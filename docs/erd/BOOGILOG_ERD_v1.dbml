@@ -1,0 +1,540 @@
+Project BOOGILOG {
+  database_type: 'MySQL'
+  Note: '2026-12-18 공통 ERD 협의 초안. 기존 학교 데이터 7개 테이블 유지. 서비스 영역 미생성·백엔드 합의 필요. 실제 학사규칙 적용 조건 및 개인정보 공개 정책은 검증 후 확정.'
+}
+
+// 학교 데이터: 이미 로컬 MySQL에 생성되었던 7개 테이블
+Enum course_name_status {
+  verified
+  spacing_variant
+  needs_review
+}
+Table academic_units {
+  unit_id varchar(16) [pk]
+  college_name text [not null]
+  department_name text
+  unit_name text [not null]
+  unit_type varchar(32) [not null]
+  reference_year smallint [not null]
+  pdf_page varchar(32)
+  review_status text
+  selection_eligible boolean
+  Note: '기존. 학과·학부·전공·트랙 통합 마스터. 선택 가능 여부 미확정.'
+}
+Table course_catalog {
+  course_code varchar(16) [pk]
+  course_name text
+  name_status course_name_status [not null]
+  Note: '기존. 이름 충돌 과목은 대표명 NULL. 학기별 원문을 유지.'
+}
+Table course_source_records {
+  course_code varchar(16) [not null]
+  academic_year smallint [not null]
+  semester tinyint [not null]
+  reported_name text [not null]
+  extracted_name text
+  review_status text [not null]
+  offering_status text [not null]
+  pdf_pages text
+  memo text
+  indexes {
+    (course_code, academic_year, semester) [pk]
+  }
+  Note: '기존. 검수본의 비회색 원문 기록.'
+}
+Table course_offerings {
+  course_code varchar(16) [not null]
+  academic_year smallint [not null]
+  semester tinyint [not null]
+  indexes {
+    (course_code, academic_year, semester) [pk]
+  }
+  Note: '기존. 실제 개설 확인 이력; 미래 개설 보장 아님.'
+}
+Table curriculum_courses {
+  source_row int [pk]
+  source_unit_name text [not null]
+  academic_unit_id varchar(16)
+  recommended_year tinyint [not null]
+  recommended_semester tinyint [not null]
+  completion_category varchar(32) [not null]
+  reported_course_code varchar(16) [not null]
+  catalog_course_code varchar(16)
+  reported_course_name text [not null]
+  credits decimal(4,1) [not null]
+  source_type text
+  curriculum_year_note text
+  source_url text
+  review_status text
+  Note: '기존. 공식 웹 교육과정; 미매핑은 NULL 허용. 현재 4개 단위만 수집.'
+}
+Table extracurricular_programs {
+  program_id varchar(16) [pk]
+  program_name text [not null]
+  support_area text
+  activity_type text
+  operating_period text
+  points_guide text
+  notes text
+  pdf_page text
+  recruitment_status text
+  Note: '기존. 가이드북 정보, 실시간 모집 정보 아님.'
+}
+Table graduation_rules {
+  source_sheet varchar(64) [not null]
+  source_row int [not null]
+  rule_id varchar(32)
+  category text [not null]
+  admission_scope text
+  completion_type text
+  target_scope text
+  rule_summary text [not null]
+  rule_unit text
+  source_reference text
+  caution text
+  source_basis text
+  indexes {
+    (source_sheet, source_row) [pk]
+  }
+  Note: '기존. 학사규칙 원문 저장. 직접 계산 금지.'
+}
+
+// 신규 제안: 검증된 계산 규칙 (로드맵 엔진과 협의)
+Table course_prerequisites {
+  course_code varchar(16) [not null]
+  prerequisite_code varchar(16) [not null]
+  verification_status varchar(20) [not null, default: 'PENDING']
+  source_reference text
+  indexes {
+    (course_code, prerequisite_code) [pk]
+  }
+  Note: '신규. 자가 참조·순환 금지, 확인된 규칙만 엔진에서 사용.'
+}
+Table graduation_requirements {
+  id bigint [pk, increment]
+  academic_unit_id varchar(16)
+  admission_year_from smallint
+  admission_year_to smallint
+  completion_type varchar(40)
+  admission_type varchar(40)
+  requirement_key varchar(50) [not null]
+  comparison_operator varchar(10) [not null]
+  requirement_value decimal(9,2) [not null]
+  value_unit varchar(20) [not null]
+  source_sheet varchar(64)
+  source_row int
+  verification_status varchar(20) [not null, default: 'PENDING']
+  rule_note text
+  indexes {
+    (academic_unit_id, admission_year_from, admission_year_to, requirement_key)
+  }
+  Note: '신규. 적용 연도/유형/규칙별 수치 조건. 원문 검증 후 VERIFIED만 사용; 예외 규칙 우선순위 별도 협의.'
+}
+
+// 사용자, 학적, 공개 설정
+Table users {
+  id bigint [pk, increment]
+  email varchar(254) [not null, unique]
+  password_hash varchar(255) [not null]
+  display_name varchar(80) [not null]
+  role varchar(20) [not null, default: 'STUDENT']
+  synthetic boolean [not null, default: false]
+  created_at datetime [not null]
+  updated_at datetime
+  Note: '신규. 비밀번호 원문 저장 금지. synthetic=true는 시연용 가상 학생.'
+}
+Table student_profiles {
+  user_id bigint [pk]
+  student_number varchar(30) [not null, unique]
+  admission_year smallint [not null]
+  current_grade tinyint [not null]
+  admission_unit_id varchar(16)
+  admission_type varchar(40)
+  desired_career varchar(100)
+  interests text
+  bio text
+  avatar_key varchar(60)
+  updated_at datetime
+  Note: '신규. 입학 학과와 선택 트랙 별도 저장. 학번 공개 여부는 별도 합의.'
+}
+Table user_privacy_settings {
+  user_id bigint [pk]
+  visibility varchar(20) [not null, default: 'PRIVATE']
+  show_student_number boolean [not null, default: false]
+  show_course_completions boolean [not null, default: false]
+  show_program_points boolean [not null, default: false]
+  updated_at datetime [not null]
+  Note: '신규. PRIVATE / HOMEPAGE / FORK. 성적·비밀번호는 항상 비공개.'
+}
+Table student_tracks {
+  user_id bigint [not null]
+  track_slot tinyint [not null]
+  academic_unit_id varchar(16) [not null]
+  indexes {
+    (user_id, track_slot) [pk]
+    (user_id, academic_unit_id) [unique]
+  }
+  Note: '신규. track_slot 1 또는 2; 동일 트랙 중복 선택 금지.'
+}
+Table career_assessments {
+  id bigint [pk, increment]
+  user_id bigint [not null]
+  provider varchar(100)
+  assessment_type varchar(100)
+  result_summary text
+  assessment_data json
+  assessed_at datetime
+  created_at datetime [not null]
+  Note: '신규. 사용자가 제공한 외부 진로검사 결과(선택). 민감 정보 공개 금지.'
+}
+
+// 교과 및 비교과 이수 내역
+Table course_completions {
+  id bigint [pk, increment]
+  user_id bigint [not null]
+  course_code varchar(16)
+  reported_course_code varchar(16)
+  course_name_snapshot varchar(255) [not null]
+  academic_year smallint [not null]
+  semester tinyint [not null]
+  completion_category varchar(32)
+  earned_credits decimal(4,1)
+  grade_value varchar(10)
+  completion_status varchar(20) [not null]
+  attempt_no tinyint [not null, default: 1]
+  created_at datetime [not null]
+  indexes {
+    (user_id, reported_course_code, academic_year, semester, attempt_no) [unique]
+  }
+  Note: '신규. 재수강/미이수 구분. 카탈로그 미매핑 원문 보존; grade_value 절대 공개 금지.'
+}
+Table program_completions {
+  id bigint [pk, increment]
+  user_id bigint [not null]
+  program_id varchar(16)
+  program_name_snapshot varchar(255) [not null]
+  academic_year smallint [not null]
+  semester tinyint [not null]
+  earned_points decimal(9,2) [not null]
+  completion_date date
+  created_at datetime [not null]
+  indexes {
+    (user_id, academic_year, semester)
+  }
+  Note: '신규. 실제 입력/시연 이수 포인트; 인정 포인트·이월은 검증된 학사규칙으로 계산.'
+}
+
+// 로드맵 및 Fork
+Table roadmaps {
+  id bigint [pk, increment]
+  user_id bigint [not null]
+  title varchar(120) [not null]
+  is_primary boolean [not null, default: false]
+  postgrad_plan text
+  created_at datetime [not null]
+  updated_at datetime
+  indexes {
+    (user_id, is_primary)
+  }
+  Note: '신규. 사용자별 복수 로드맵; 대표 로드맵 최대 1개는 서비스 트랜잭션에서 보장.'
+}
+Table roadmap_blocks {
+  id bigint [pk, increment]
+  roadmap_id bigint [not null]
+  block_type varchar(25) [not null]
+  course_code varchar(16)
+  program_id varchar(16)
+  course_completion_id bigint
+  program_completion_id bigint
+  target_year tinyint [not null]
+  target_semester tinyint [not null]
+  sort_order int [not null]
+  title varchar(255) [not null]
+  planned_credits decimal(4,1)
+  planned_points decimal(9,2)
+  status varchar(20) [not null, default: 'PLANNED']
+  note text
+  recommendation_reason text
+  indexes {
+    (roadmap_id, target_year, target_semester, sort_order) [unique]
+  }
+  Note: '신규. COURSE / EXTRACURRICULAR / ACADEMIC_SYSTEM / EMPTY. 유형별 참조 검증, 이수 소유자 일치 확인; 빈칸 및 사유 보존.'
+}
+Table roadmap_forks {
+  id bigint [pk, increment]
+  source_roadmap_id bigint [not null]
+  target_roadmap_id bigint [not null, unique]
+  source_snapshot json [not null]
+  created_at datetime [not null]
+  Note: '신규. 원본/결과 로드맵 및 당시 원본 스냅샷 보존. 원본 사용자의 FORK 허용 여부 확인.'
+}
+Table fork_changes {
+  id bigint [pk, increment]
+  fork_id bigint [not null]
+  change_type varchar(30) [not null]
+  before_data json
+  after_data json
+  reason text
+  Note: '신규. 제외/이동/빈칸/추가 등 원본 대비 변경 이력.'
+}
+
+// 미니홈피: posts, room_objects는 기존 Spring 엔티티를 기준으로 설계
+Table posts {
+  id bigint [pk, increment]
+  user_id bigint [not null]
+  category varchar(30) [not null]
+  title varchar(100) [not null]
+  content text [not null]
+  ai_summary text
+  ai_status varchar(20) [not null, default: 'NONE']
+  created_at datetime [not null]
+  updated_at datetime
+  indexes {
+    (user_id, created_at)
+    (user_id, category, created_at)
+  }
+  Note: '현재 Java Post 엔티티 기준. category/ai_status는 문자열 enum. user_id FK는 로그인 연동 시 적용.'
+}
+Table room_objects {
+  id bigint [pk, increment]
+  user_id bigint [not null]
+  type varchar(30) [not null]
+  post_id bigint
+  x int
+  y int
+  acquired_at datetime [not null]
+  indexes {
+    (user_id, acquired_at)
+  }
+  Note: '현재 Java RoomObject 기준. 연결 게시글은 변경 가능; 사용자 소유 일치 검증.'
+}
+Table pinned_posts {
+  user_id bigint [not null]
+  slot tinyint [not null]
+  post_id bigint [not null]
+  indexes {
+    (user_id, slot) [pk]
+    (user_id, post_id) [unique]
+  }
+  Note: '신규. 고정 3개: slot 1~3, 본인 게시글만.'
+}
+Table badges {
+  id bigint [pk, increment]
+  code varchar(50) [not null, unique]
+  name varchar(100) [not null]
+  description text
+  icon_key varchar(100)
+  criteria json
+  Note: '신규. 배지 정의. 지급 규칙은 서비스에서 검증.'
+}
+Table user_badges {
+  user_id bigint [not null]
+  badge_id bigint [not null]
+  earned_at datetime [not null]
+  representative_slot tinyint
+  indexes {
+    (user_id, badge_id) [pk]
+    (user_id, representative_slot) [unique]
+  }
+  Note: '신규. 대표 배지 슬롯 1~3; NULL은 비대표.'
+}
+
+// 소셜 및 이용 분석
+Table guestbook_entries {
+  id bigint [pk, increment]
+  owner_user_id bigint [not null]
+  author_user_id bigint [not null]
+  content text [not null]
+  created_at datetime [not null]
+  deleted_at datetime
+  indexes {
+    (owner_user_id, created_at)
+  }
+}
+Table direct_messages {
+  id bigint [pk, increment]
+  sender_user_id bigint [not null]
+  recipient_user_id bigint [not null]
+  content text [not null]
+  sent_at datetime [not null]
+  read_at datetime
+  indexes {
+    (recipient_user_id, sent_at)
+    (sender_user_id, sent_at)
+  }
+  Note: '신규. 송수신자만 조회 가능; 차단 검사.'
+}
+Table user_blocks {
+  blocker_user_id bigint [not null]
+  blocked_user_id bigint [not null]
+  created_at datetime [not null]
+  indexes {
+    (blocker_user_id, blocked_user_id) [pk]
+  }
+}
+Table content_reports {
+  id bigint [pk, increment]
+  reporter_user_id bigint [not null]
+  reported_user_id bigint [not null]
+  guestbook_entry_id bigint
+  direct_message_id bigint
+  reason text [not null]
+  review_status varchar(20) [not null, default: 'PENDING']
+  created_at datetime [not null]
+  Note: '신규. 신고 대상 메시지/방명록 중 하나를 지정하거나 사용자 신고. 신고 권한·대상 정합성 검사.'
+}
+Table homepage_likes {
+  liker_user_id bigint [not null]
+  owner_user_id bigint [not null]
+  created_at datetime [not null]
+  indexes {
+    (liker_user_id, owner_user_id) [pk]
+    (owner_user_id)
+  }
+}
+Table post_likes {
+  user_id bigint [not null]
+  post_id bigint [not null]
+  created_at datetime [not null]
+  indexes {
+    (user_id, post_id) [pk]
+    (post_id)
+  }
+  Note: '신규 제안. 블로그 인기순용; 미니홈피 좋아요와 구분, 기능 확정 필요.'
+}
+Table homepage_visits {
+  id bigint [pk, increment]
+  owner_user_id bigint [not null]
+  visitor_user_id bigint
+  visited_at datetime [not null]
+  indexes {
+    (owner_user_id, visited_at)
+  }
+  Note: '신규. 방문 통계; 중복 집계 정책 협의. 외부 공개는 집계값만.'
+}
+Table activity_events {
+  id bigint [pk, increment]
+  user_id bigint
+  session_key varchar(64)
+  event_type varchar(60) [not null]
+  entity_type varchar(50)
+  entity_id varchar(64)
+  metadata json
+  occurred_at datetime [not null]
+  indexes {
+    (event_type, occurred_at)
+    (user_id, occurred_at)
+  }
+  Note: '신규. 온보딩·로드맵 생성·Fork 전환 분석. 개인 메시지/성적/비밀번호/토큰은 로그에 기록 금지.'
+}
+Table extracurricular_alert_preferences {
+  user_id bigint [pk]
+  enabled boolean [not null, default: false]
+  min_points decimal(9,2)
+  activity_type varchar(50)
+  updated_at datetime
+  Note: '선택 기능. 가이드북 프로그램을 실시간 모집 알림으로 표현하지 않음.'
+}
+
+// 기존 스키마 FK
+Ref: course_source_records.course_code > course_catalog.course_code
+Ref: course_source_records.(course_code, academic_year, semester) - course_offerings.(course_code, academic_year, semester)
+Ref: curriculum_courses.academic_unit_id > academic_units.unit_id
+Ref: curriculum_courses.catalog_course_code > course_catalog.course_code
+// 신규 학사 규칙 FK
+Ref: course_prerequisites.course_code > course_catalog.course_code
+Ref: course_prerequisites.prerequisite_code > course_catalog.course_code
+Ref: graduation_requirements.academic_unit_id > academic_units.unit_id
+Ref: graduation_requirements.(source_sheet, source_row) > graduation_rules.(source_sheet, source_row)
+// 사용자 및 이수
+Ref: users.id - student_profiles.user_id
+Ref: users.id - user_privacy_settings.user_id
+Ref: student_profiles.admission_unit_id > academic_units.unit_id
+Ref: student_tracks.user_id > users.id
+Ref: student_tracks.academic_unit_id > academic_units.unit_id
+Ref: career_assessments.user_id > users.id
+Ref: course_completions.user_id > users.id
+Ref: course_completions.course_code > course_catalog.course_code
+Ref: program_completions.user_id > users.id
+Ref: program_completions.program_id > extracurricular_programs.program_id
+// 로드맵
+Ref: roadmaps.user_id > users.id
+Ref: roadmap_blocks.roadmap_id > roadmaps.id
+Ref: roadmap_blocks.course_code > course_catalog.course_code
+Ref: roadmap_blocks.program_id > extracurricular_programs.program_id
+Ref: roadmap_blocks.course_completion_id > course_completions.id
+Ref: roadmap_blocks.program_completion_id > program_completions.id
+Ref: roadmap_forks.source_roadmap_id > roadmaps.id
+Ref: roadmaps.id - roadmap_forks.target_roadmap_id
+Ref: fork_changes.fork_id > roadmap_forks.id
+// 미니홈피 및 상호작용
+Ref: posts.user_id > users.id
+Ref: room_objects.user_id > users.id
+Ref: room_objects.post_id > posts.id
+Ref: pinned_posts.user_id > users.id
+Ref: pinned_posts.post_id > posts.id
+Ref: user_badges.user_id > users.id
+Ref: user_badges.badge_id > badges.id
+Ref: guestbook_entries.owner_user_id > users.id
+Ref: guestbook_entries.author_user_id > users.id
+Ref: direct_messages.sender_user_id > users.id
+Ref: direct_messages.recipient_user_id > users.id
+Ref: user_blocks.blocker_user_id > users.id
+Ref: user_blocks.blocked_user_id > users.id
+Ref: content_reports.reporter_user_id > users.id
+Ref: content_reports.reported_user_id > users.id
+Ref: content_reports.guestbook_entry_id > guestbook_entries.id
+Ref: content_reports.direct_message_id > direct_messages.id
+Ref: homepage_likes.liker_user_id > users.id
+Ref: homepage_likes.owner_user_id > users.id
+Ref: post_likes.user_id > users.id
+Ref: post_likes.post_id > posts.id
+Ref: homepage_visits.owner_user_id > users.id
+Ref: homepage_visits.visitor_user_id > users.id
+Ref: activity_events.user_id > users.id
+Ref: users.id - extracurricular_alert_preferences.user_id
+
+TableGroup school_data {
+  academic_units
+  course_catalog
+  course_source_records
+  course_offerings
+  curriculum_courses
+  extracurricular_programs
+  graduation_rules
+  course_prerequisites
+  graduation_requirements
+}
+TableGroup accounts_and_records {
+  users
+  student_profiles
+  user_privacy_settings
+  student_tracks
+  career_assessments
+  course_completions
+  program_completions
+}
+TableGroup roadmap_engine {
+  roadmaps
+  roadmap_blocks
+  roadmap_forks
+  fork_changes
+}
+TableGroup mini_homepage {
+  posts
+  room_objects
+  pinned_posts
+  badges
+  user_badges
+}
+TableGroup social_and_analysis {
+  guestbook_entries
+  direct_messages
+  user_blocks
+  content_reports
+  homepage_likes
+  post_likes
+  homepage_visits
+  activity_events
+  extracurricular_alert_preferences
+}
