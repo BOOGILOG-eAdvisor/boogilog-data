@@ -1,0 +1,20 @@
+{
+  "tables": 34,
+  "foreign_keys": 52,
+  "counts": {
+    "academic_units": 65,
+    "course_catalog": 1339,
+    "course_source_records": 1401,
+    "course_offerings": 1093,
+    "curriculum_courses": 597,
+    "extracurricular_programs": 355,
+    "graduation_rules": 24,
+    "graduation_requirements": 13,
+    "users": 16,
+    "posts": 52,
+    "roadmaps": 16,
+    "roadmap_blocks": 1051
+  },
+  "curriculum_without_code": 15,
+  "validation": "SQLite relational emulation; actual MySQL execution required"
+}

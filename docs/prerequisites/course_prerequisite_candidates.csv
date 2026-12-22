@@ -1,0 +1,5 @@
+course_code,prerequisite_code,course_name,prerequisite_name,academic_year,offered_semester,verification_status,rule_scope,source_reference,engine_enabled
+GEN0942,GEN0925,융복합적 사고와 글쓰기,사고와 표현,2026,1,PENDING,구 사고와 표현 2과목 모두 미수강 또는 재수강 대상자 중 4개 대체과목 중 1개 선택,2026-1 수강신청책자 PDF 8·16쪽 및 2026-2 학업이수가이드 PDF 20쪽,FALSE
+GEN0677,GEN0925,성찰을 위한 자기서사,사고와 표현,2026,1,PENDING,구 사고와 표현 2과목 모두 미수강 또는 재수강 대상자 중 4개 대체과목 중 1개 선택,2026-1 수강신청책자 PDF 8·16쪽 및 2026-2 학업이수가이드 PDF 20쪽,FALSE
+GEN0749,GEN0925,논리적 사고와 토의 토론,사고와 표현,2026,2,PENDING,구 사고와 표현 2과목 모두 미수강 또는 재수강 대상자 중 4개 대체과목 중 1개 선택,2026-2 수강신청책자 PDF 7·14쪽 및 2026-2 학업이수가이드 PDF 20쪽,FALSE
+GEN0750,GEN0925,교양인을 위한 세상 읽기,사고와 표현,2026,2,PENDING,구 사고와 표현 2과목 모두 미수강 또는 재수강 대상자 중 4개 대체과목 중 1개 선택,2026-2 수강신청책자 PDF 7·14쪽 및 2026-2 학업이수가이드 PDF 20쪽,FALSE
