@@ -100,20 +100,19 @@ def master(w):
                 continue
             names[code].add(name)
             records.append((code,2026,semester,name,raw,review,status,pages,memo))
-    # Use confirmed timetable only: the comparison sheet includes automatic candidates.
-    for r in records:
-        if r[6]=='있음': offerings.append(r[:3])
     curriculum=[]; missing=[]
-    mapping={'웹공학트랙':'T038','융합보안학과':'T048','AI응용학과':'T047','디자인대학 UXUI 관련 트랙':None}
+    mapping={'웹공학트랙':'T038','융합보안학과':'T048','AI응용학과':'T047','디자인대학 UXUI 관련 트랙':'T031'}
     for i,r in enumerate(sheet('공식웹_교육과정'),2):
         unit,year,term,cat,code,name,credits,typ,yr,url,status=r[:11]
         if not code: missing.append((unit,name));continue
         names[code].add(name)
-        curriculum.append((i,unit,mapping.get(unit),year,term,cat,code,code,name,credits,typ,yr,url,status))
+        if cat=='전선(상호)': cat,status='전선',f'{status}, 상호인정'
+        curriculum.append((i,unit,mapping[unit],year,term,cat,code,code,name,credits,typ,yr,url,status))
     for i,r in enumerate(sheet('공식웹_교육과정_추가'),100002):
         uid,unit,year,term,cat,code,name,credits,off,origin,url,date=r[:12]
         if not code: missing.append((unit,name));continue
         names[code].add(name)
+        if cat=='전선(상호)': cat,origin='전선',f'{origin}, 상호인정'
         curriculum.append((i,unit,uid,year,term,cat,code,code,name,credits,'공식 웹 교육과정','2026년 조사 '+str(date),url,'2026 개설 '+str(off)+' / '+str(origin)))
     verified_codes={r[0] for r in records if r[6]=='있음'} | {r[6] for r in curriculum}
     catalog=[]
@@ -127,6 +126,46 @@ def master(w):
             catalog.append((code,max(variants,key=len),'spacing_variant'))
         else:
             catalog.append((code,None,'needs_review'))
+    # Match API develop 488820c (tools/seed/extract_school_seed.py).
+    # Keep raw-only catalog entries for source/demo FK integrity; engine offerings
+    # use only the API catalog. O is historical evidence, not a 2027 guarantee.
+    observed={r[0]:r for r in sheet('2026_학기비교') if r[0]}
+    audits=[{r[0]:r for r in sheet(f'2026-{semester}_과목_검수본') if r[0]} for semester in (1,2)]
+    def offered_semesters(code):
+        found=[]
+        for semester,audit in enumerate(audits,1):
+            _,_,_,verdict,section,*_=audit.get(code,(None,)*7)
+            marked=code in observed and observed[code][1+semester]=='O'
+            if section=='있음' or (marked and verdict!='대응표에만 나옴'):
+                found.append(semester)
+        return found
+    engine_catalog={}
+    for c in curriculum:
+        engine_catalog.setdefault(c[6],(c[8],'verified'))
+    for code in sorted(set(audits[0]) | set(audits[1])):
+        if code in engine_catalog or not offered_semesters(code): continue
+        audit_rows=[audit[code] for audit in audits if code in audit]
+        variants={re.sub(r'\s+','',r[1] or ''):r[1] for r in audit_rows}
+        if len(variants)!=1 or '' in variants: continue
+        engine_catalog[code]=(next(iter(variants.values())).strip(),
+                              'verified' if any(r[4]=='있음' for r in audit_rows) else 'needs_review')
+    combined={r[0]:r[1:] for r in catalog}
+    combined.update(engine_catalog)
+    catalog=[(code,*combined[code]) for code in sorted(combined)]
+    offerings=[(code,2026,semester) for code in sorted(engine_catalog) for semester in offered_semesters(code)]
+    # A course_offerings row must have source evidence for the same semester.
+    existing={r[:3] for r in records}
+    for code,year,semester in offerings:
+        if (code,year,semester) in existing: continue
+        audit=audits[semester-1].get(code)
+        comparison=observed.get(code)
+        label=(audit[1] if audit else None) or (comparison[1] if comparison else None)
+        if not label:
+            raise ValueError(f'Missing evidence label: {code}/{semester}')
+        records.append((code,year,semester,label,None,
+                        '학기비교 O 기반(분반 검수 미확인)','학기비교 O',None,
+                        '2026_학기비교의 O; 실제 분반 확인 여부와 구분'))
+    records.sort(key=lambda r:(r[2],r[0]))
     add('course_catalog','course_code course_name name_status',catalog)
     add('course_source_records','course_code academic_year semester reported_name extracted_name review_status offering_status pdf_pages memo',records)
     add('course_offerings','course_code academic_year semester',offerings)
@@ -139,24 +178,34 @@ def master(w):
         cat,target,summary,caution,url,basis=r[:6]
         rules.append(('공식웹_학사규칙',i,None,cat,None,None,target,summary,None,url,caution,basis))
     add('graduation_rules','source_sheet source_row rule_id category admission_scope completion_type target_scope rule_summary rule_unit source_reference caution source_basis',rules)
-    # Mirror the 13 API develop seed rules, retaining PENDING and noting the honor exception.
-    # Do not promote conditional prerequisites or excess major-credit conversion.
-    requirements=[
-      (2016,None,'TOTAL_CREDITS','>=',130,'CREDIT','학사규칙10',9,'VERIFIED','교과 130학점 이상'),
-      (2016,None,'GENERAL_CREDITS','>=',31,'CREDIT','학사규칙10',9,'VERIFIED','교양 31학점 이상'),
-      (2016,None,'MAJOR_CREDITS','>=',78,'CREDIT','학사규칙10',9,'VERIFIED','전공 78학점 이상'),
-      (2017,'융합전공Ⅰ','TRACK_CREDITS','>=',39,'CREDIT','학사규칙10',2,'VERIFIED','트랙별 39'),
-      (2017,'융합전공Ⅰ','TRACK_FOUNDATION_CREDITS','>=',3,'CREDIT','학사규칙10',2,'VERIFIED','전기 3'),
-      (2017,'융합전공Ⅰ','TRACK_REQUIRED_CREDITS','>=',15,'CREDIT','학사규칙10',2,'VERIFIED','전필 15'),
-      (2017,'융합전공Ⅰ','TRACK_ELECTIVE_CREDITS','>=',21,'CREDIT','학사규칙10',2,'VERIFIED','전선 21'),
-      (2016,None,'EXTRA_POINTS','>=',800,'POINT','학사규칙10',10,'VERIFIED','비교과 800P'),
-      (2016,None,'EXTRA_POINTS_PER_SEMESTER','<=',200,'POINT',None,None,'VERIFIED','학기당 200P 인정; 이월과 예외 별도'),
-      (2016,None,'MAX_CREDITS_PER_SEMESTER','<=',18,'CREDIT','학사규칙10',11,'VERIFIED','일반 한도 18학점'),
-      (2016,None,'HONOR_GPA_THRESHOLD','>=',4.0,'GPA','학사규칙10',11,'VERIFIED','평점 4.0 이상 + 직전학기 15학점 이상 취득 및 F 없음 모두 필요; 엔진 후속 검증'),
-      (2016,None,'HONOR_MAX_CREDITS_PER_SEMESTER','<=',21,'CREDIT','학사규칙10',11,'VERIFIED','성적 우수 예외 조건 충족 시 21학점; 엔진 후속 검증'),
-      (2024,None,'GENERAL_REQUIRED_CREDITS','>=',13,'CREDIT',None,None,'PENDING','24학번 교필 13; 학번별 차이 확인 전 엔진 미사용'),
+    # Snapshot of API develop 488820c; unresolved policy stays out of VERIFIED.
+    requirements = [
+        (None, 2016, None, None, "TOTAL_CREDITS", ">=", 130, "CREDIT", "학사규칙10", 9, "VERIFIED", "교과 130학점 이상 (R008)"),
+        (None, 2016, None, None, "GENERAL_CREDITS", ">=", 31, "CREDIT", "학사규칙10", 9, "VERIFIED", "교양 31학점 이상 (R008)"),
+        (None, 2016, None, None, "MAJOR_CREDITS", ">=", 78, "CREDIT", "학사규칙10", 9, "VERIFIED", "전공 78학점 이상 (R008)"),
+        (None, 2017, None, "융합전공Ⅰ", "TRACK_CREDITS", ">=", 39, "CREDIT", "학사규칙10", 2, "VERIFIED", "트랙별 총 39 (R001/R002)"),
+        (None, 2017, None, "융합전공Ⅰ", "TRACK_FOUNDATION_CREDITS", ">=", 3, "CREDIT", "학사규칙10", 2, "VERIFIED", "전공기초 3"),
+        (None, 2017, None, "융합전공Ⅰ", "TRACK_REQUIRED_CREDITS", ">=", 15, "CREDIT", "학사규칙10", 2, "VERIFIED", "전공필수 15"),
+        (None, 2017, None, "융합전공Ⅰ", "TRACK_ELECTIVE_CREDITS", ">=", 21, "CREDIT", "학사규칙10", 2, "VERIFIED", "전공선택 21"),
+        (None, 2017, None, "심화전공", "TRACK_CREDITS", ">=", 78, "CREDIT", "학사규칙10", 6, "VERIFIED", "학과·전공 하나만 이수: 총 78 (R005)"),
+        (None, 2017, None, "심화전공", "TRACK_FOUNDATION_CREDITS", ">=", 3, "CREDIT", "학사규칙10", 6, "VERIFIED", "전공기초 3"),
+        (None, 2017, None, "심화전공", "TRACK_REQUIRED_CREDITS", ">=", 15, "CREDIT", "학사규칙10", 6, "VERIFIED", "전공필수 15"),
+        (None, 2017, None, "심화전공", "TRACK_ELECTIVE_CREDITS", ">=", 60, "CREDIT", "학사규칙10", 6, "VERIFIED", "전공선택 60"),
+        *[(unit, 2017, None, "심화전공", key, ">=", value, "CREDIT", "학사규칙10", 6, "VERIFIED", note)
+          for unit in ("T046", "T047", "T048")  # 창의융합대학 학과 (홈페이지 6218 전공 이수학점)
+          for key, value, note in (("TRACK_REQUIRED_CREDITS", 21, "창의융합대학 학과 전공필수 21"),
+                                   ("TRACK_ELECTIVE_CREDITS", 54, "창의융합대학 학과 전공선택 54"))],
+        (None, 2016, None, None, "EXTRA_POINTS", ">=", 800, "POINT", "학사규칙10", 10, "VERIFIED", "비교과 800P (R009)"),
+        (None, 2016, None, None, "EXTRA_POINTS_PER_SEMESTER", "<=", 200, "POINT", None, None, "VERIFIED", "학기당 200P 인정, 초과분 200P 한도 이월 (공식웹_학사규칙)"),
+        (None, 2016, None, None, "MAX_CREDITS_PER_SEMESTER", "<=", 18, "CREDIT", "학사규칙10", 11, "VERIFIED", "학기당 최대 18학점 (R010, 학사경고 예외는 미반영)"),
+        (None, 2016, None, None, "HONOR_GPA_THRESHOLD", ">=", 4.0, "GPA", "학사규칙10", 11, "VERIFIED", "직전 학기 평점 4.0 이상이면 (R010 성적우수 예외, 예린 확인 12/22)"),
+        (None, 2016, None, None, "HONOR_MIN_CREDITS", ">=", 15, "CREDIT", None, None, "VERIFIED", "성적우수는 직전 학기 15학점 이상 취득, F 없음도 필요 (2026-1 학업이수가이드 6쪽)"),
+        (None, 2016, None, None, "HONOR_MAX_CREDITS_PER_SEMESTER", "<=", 21, "CREDIT", "학사규칙10", 11, "VERIFIED", "21학점까지 신청 가능 (성적우수, 예린 확인 12/22)"),
+        (None, 2024, None, None, "GENERAL_REQUIRED_CREDITS", ">=", 13, "CREDIT", None, None, "PENDING", "24학번 교필 13 — 학번별 차이 확인 전이라 엔진 미사용"),
+        # 전기·전필 초과분의 전선 인정은 학교 확인 중이라 넣지 않음 (규칙이 없으면 인정). 인정하지 않는다고 확인되면
+        # CORE_EXCESS_AS_ELECTIVE 를 값 0, VERIFIED 로 추가
     ]
-    add('graduation_requirements','admission_year_from completion_type requirement_key comparison_operator requirement_value value_unit source_sheet source_row verification_status rule_note',requirements)
+    add('graduation_requirements','academic_unit_id admission_year_from admission_year_to completion_type requirement_key comparison_operator requirement_value value_unit source_sheet source_row verification_status rule_note',requirements)
     return rows,missing
 
 def seed_sql(rows):
@@ -186,6 +235,8 @@ def main():
     if c.execute('PRAGMA foreign_key_check').fetchall(): raise RuntimeError('Foreign key violation')
     assert c.execute('SELECT count(*) FROM users WHERE synthetic=TRUE AND display_name IS NOT NULL').fetchone()[0]==16
     assert c.execute("SELECT count(*) FROM course_offerings WHERE course_code='V020012' AND academic_year=2026 AND semester=1").fetchone()[0]==1
+    assert c.execute("SELECT count(*) FROM curriculum_courses WHERE academic_unit_id='T031'").fetchone()[0]==23
+    assert c.execute("SELECT count(*) FROM graduation_requirements WHERE completion_type='심화전공' AND verification_status='VERIFIED'").fetchone()[0]==10
     counts={t:c.execute('SELECT count(*) FROM '+quoted(t)).fetchone()[0] for t in rows}
     counts.update({t:c.execute('SELECT count(*) FROM '+quoted(t)).fetchone()[0] for t in ['users','posts','roadmaps','roadmap_blocks']})
     (OUT/'01_schema.sql').write_text('-- ERD v1 generated schema. Run only on a NEW disposable database.\nSET NAMES utf8mb4;\n\n'+mysql,encoding='utf-8')
