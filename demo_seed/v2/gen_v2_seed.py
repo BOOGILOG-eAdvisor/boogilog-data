@@ -69,6 +69,13 @@ CREATE TABLE IF NOT EXISTS `goals` (
   CONSTRAINT `fk_g_user` FOREIGN KEY (`user_id`) REFERENCES `users`(`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
+CREATE TABLE IF NOT EXISTS `roadmap_badges` (
+  `roadmap_id` bigint PRIMARY KEY COMMENT '관리자 추천 로드맵 표시 (api가 없으면 자동 생성)',
+  `badge` varchar(20) NOT NULL COMMENT 'ALUMNI / PROFESSOR',
+  `updated_by` bigint,
+  `updated_at` timestamp NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
 CREATE TABLE IF NOT EXISTS `academic_calendar` (
   `id` bigint PRIMARY KEY AUTO_INCREMENT,
   `title` varchar(100) NOT NULL,
@@ -217,6 +224,11 @@ def seed():
            "-- 모두 시연용 가상 데이터. 학사일정 날짜는 학교 공지 확인 전 값",
            "SET NAMES utf8mb4;", "START TRANSACTION;", ""]
 
+    out.append("-- 관리자 계정 (비밀번호 demo1234, 관리자 화면 /v2/admin)")
+    out.append("INSERT INTO users (id, email, password_hash, display_name, role, synthetic, created_at, updated_at) VALUES "
+               "(100, 'admin@example.com', '$2b$10$8IndLJ1UX2bz/guTzkgSLegl.2O8V2N5Yjh7GuBmIcINFcS4ojq1u', '센터 관리자', 'ADMIN', TRUE, "
+               f"{q(NOW)}, {q(NOW)});")
+    out.append("")
     out.append("-- 시안 이름 맞추기")
     for uid, n in NAMES.items():
         out.append(f"UPDATE users SET display_name = {q(n)}, updated_at = {q(NOW)} WHERE id = {uid};")
@@ -282,6 +294,7 @@ UNION ALL SELECT 'academic_calendar', COUNT(*) FROM academic_calendar
 UNION ALL SELECT '비교과 방식 있음', COUNT(*) FROM extracurricular_programs WHERE delivery_mode IS NOT NULL
 UNION ALL SELECT '비교과 전체', COUNT(*) FROM extracurricular_programs
 UNION ALL SELECT '흥미유형 있음', COUNT(*) FROM student_profiles WHERE holland_code IS NOT NULL
+UNION ALL SELECT '관리자 계정', COUNT(*) FROM users WHERE role = 'ADMIN'
 UNION ALL SELECT 'HS진로개발진단', COUNT(*) FROM career_assessments WHERE assessment_type LIKE 'HS진로개발진단%';
 """
 

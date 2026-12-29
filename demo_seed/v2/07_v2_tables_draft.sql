@@ -41,6 +41,13 @@ CREATE TABLE IF NOT EXISTS `goals` (
   CONSTRAINT `fk_g_user` FOREIGN KEY (`user_id`) REFERENCES `users`(`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
+CREATE TABLE IF NOT EXISTS `roadmap_badges` (
+  `roadmap_id` bigint PRIMARY KEY COMMENT '관리자 추천 로드맵 표시 (api가 없으면 자동 생성)',
+  `badge` varchar(20) NOT NULL COMMENT 'ALUMNI / PROFESSOR',
+  `updated_by` bigint,
+  `updated_at` timestamp NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
 CREATE TABLE IF NOT EXISTS `academic_calendar` (
   `id` bigint PRIMARY KEY AUTO_INCREMENT,
   `title` varchar(100) NOT NULL,

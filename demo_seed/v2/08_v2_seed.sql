@@ -4,6 +4,9 @@
 SET NAMES utf8mb4;
 START TRANSACTION;
 
+-- 관리자 계정 (비밀번호 demo1234, 관리자 화면 /v2/admin)
+INSERT INTO users (id, email, password_hash, display_name, role, synthetic, created_at, updated_at) VALUES (100, 'admin@example.com', '$2b$10$8IndLJ1UX2bz/guTzkgSLegl.2O8V2N5Yjh7GuBmIcINFcS4ojq1u', '센터 관리자', 'ADMIN', TRUE, '2026-12-29 09:00:00', '2026-12-29 09:00:00');
+
 -- 시안 이름 맞추기
 UPDATE users SET display_name = '김한성', updated_at = '2026-12-29 09:00:00' WHERE id = 1;
 UPDATE users SET display_name = '이도윤', updated_at = '2026-12-29 09:00:00' WHERE id = 2;
