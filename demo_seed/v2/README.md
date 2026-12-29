@@ -20,6 +20,8 @@
 | career_assessments | +9 | HS진로개발진단 T점수 5, 고용24 흥미유형 4 |
 
 ## 바뀐 것
+- 관리자 계정 추가: admin@example.com / demo1234 (users 100번, role ADMIN)
+- roadmap_badges 테이블 초안 추가 (관리자 추천 로드맵 표시)
 - users 이름 시안과 맞춤: 1 김한성, 2 이도윤, 3 최지우, 4 강태오, 6 정하린, 7 윤서아
 - student_profiles: 16명 성별·흥미유형·소개, 일부 BGM
 - user_privacy_settings: 1번 항목별 공개, 5·9·11번 별명 표시
