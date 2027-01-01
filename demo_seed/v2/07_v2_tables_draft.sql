@@ -1,5 +1,5 @@
 -- 07_v2_tables_draft.sql
--- v2 시안 새 기능 테이블·칸 초안 (boogilog-data #10 확정 전, 정헌 확인 후 수정 가능)
+-- v2 기능 테이블 및 컬럼 확정 (boogilog-data #10)
 -- 01 → 02 → demo_seed → 04 → 05 다음에 한 번 실행
 
 CREATE TABLE IF NOT EXISTS `questions` (
@@ -26,6 +26,7 @@ CREATE TABLE IF NOT EXISTS `notifications` (
   `read_at` datetime,
   `created_at` datetime NOT NULL,
   KEY `idx_n_user` (`user_id`, `created_at`),
+  KEY `idx_n_unread` (`user_id`, `read_at`, `created_at`),
   CONSTRAINT `fk_n_user` FOREIGN KEY (`user_id`) REFERENCES `users`(`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
@@ -38,6 +39,7 @@ CREATE TABLE IF NOT EXISTS `goals` (
   `created_at` datetime NOT NULL,
   `updated_at` datetime,
   KEY `idx_g_user` (`user_id`),
+  CONSTRAINT `chk_goals_progress` CHECK (`progress` BETWEEN 0 AND 100),
   CONSTRAINT `fk_g_user` FOREIGN KEY (`user_id`) REFERENCES `users`(`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
@@ -56,7 +58,8 @@ CREATE TABLE IF NOT EXISTS `academic_calendar` (
   `kind` varchar(20) NOT NULL COMMENT 'GRADE / REGISTER / TRACK / PROGRAM',
   `link` varchar(500),
   `note` varchar(200),
-  KEY `idx_c_date` (`starts_on`)
+  KEY `idx_c_date` (`starts_on`),
+  CONSTRAINT `chk_calendar_dates` CHECK (`ends_on` IS NULL OR `ends_on` >= `starts_on`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 ALTER TABLE `student_profiles`
@@ -69,11 +72,15 @@ ALTER TABLE `student_profiles`
 ALTER TABLE `user_privacy_settings`
   ADD COLUMN `display_name_mode` varchar(10) NOT NULL DEFAULT 'REAL' COMMENT 'REAL / NICK / ANON',
   ADD COLUMN `field_visibility` json NULL COMMENT '항목별 공개: ALL / TRACK / ME',
-  ADD COLUMN `small_group_guard` boolean NOT NULL DEFAULT true COMMENT '소수 조합 자동 보호';
+  ADD COLUMN `small_group_guard` boolean NOT NULL DEFAULT true COMMENT '소수 조합 자동 보호',
+  ADD CONSTRAINT `chk_display_name_mode` CHECK (`display_name_mode` IN ('REAL', 'NICK', 'ANON'));
 
 ALTER TABLE `extracurricular_programs`
   ADD COLUMN `delivery_mode` varchar(10) NULL COMMENT 'ONLINE / OFFLINE / MIXED, NULL은 미확인',
   ADD COLUMN `apply_start` date NULL,
   ADD COLUMN `apply_end` date NULL,
   ADD COLUMN `capacity` int NULL COMMENT 'NULL은 무제한',
-  ADD COLUMN `applied_count` int NULL;
+  ADD COLUMN `applied_count` int NULL,
+  ADD CONSTRAINT `chk_delivery_mode` CHECK (`delivery_mode` IN ('ONLINE', 'OFFLINE', 'MIXED')),
+  ADD CONSTRAINT `chk_apply_dates` CHECK (`apply_start` IS NULL OR `apply_end` IS NULL OR `apply_end` >= `apply_start`),
+  ADD CONSTRAINT `chk_program_counts` CHECK ((`capacity` IS NULL OR `capacity` >= 0) AND (`applied_count` IS NULL OR `applied_count` >= 0));
