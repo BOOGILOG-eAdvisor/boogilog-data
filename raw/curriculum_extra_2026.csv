@@ -1,0 +1,927 @@
+unit_id,year,semester,category,course_code,course_name,credits,source_type,source_url,review_status
+T001,1,1,전기,CTH0025,영화로 읽는 영미문화콘텐츠,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,2,1,전선,P010098,그리스로마문화와 성서이야기,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,2,1,전선,P010184,English Conversation Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,2,1,전선,P010185,영미콘텐츠 AI활용,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,2,2,전선,P010171,영미콘텐츠와 미디어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,2,2,전선,P010179,영미콘텐츠 독해번역,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,2,2,전선,P010182,English Conversation Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,3,1,전선,P010130,English Writing Skills,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,3,1,전선,P010150,드라마로 보는 영미사회,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,3,1,전선,P012014,영어 데이터 활용,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,3,2,전선,P010149,영미문화 스토리텔링,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,3,2,전선,P010187,실용영어청취,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,4,1,전선,P010138,Business English,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,4,1,전선,P010141,영어발음의 실제 캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,4,2,전선,P010129,Job English,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T001,4,2,전선,P010188,세미나: 할리우드영화와 미국문화연구,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5643/subview.do,홈페이지 교육과정
+T002,1,1,전선,M020028,언어와 데이터,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,1,1,전기,CTH0026,영어 시스템의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,2,1,전선,P010127,실용영문법Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,2,1,전선,P010152,영어 구문 해석 Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,2,1,전선,P010184,English Conversation Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,2,1,전필,P012021,AI 활용 영어학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,2,2,전선,P010146,English Pronunciation,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,2,2,전선,P010153,영어 구문 해석 Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,2,2,전선,P010179,영미콘텐츠 독해번역,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,2,2,전선,P010182,English Conversation Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,2,2,전필,P012012,실용영문법 Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,2,2,전선,R010076,무역영어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,3,1,전선,P010130,English Writing Skills,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,3,1,전필,P012014,영어 데이터 활용,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,3,1,전필,P012016,English Word Elements,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,3,2,전선,P010154,영한 번역,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,3,2,전선,P010187,실용영어청취,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,3,2,전필,P012019,English Sentence Analysis,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,4,1,전선,P010138,Business English,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,4,1,전선,P010141,영어발음의 실제 캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,4,2,전선,P010129,Job English,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,4,2,전선,P010189,영어 대화 분석 캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T002,4,2,전필,P012020,영어의 화용과 은유,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5579/subview.do,홈페이지 교육과정
+T005,1,1,전기,CTH0023,역사콘텐츠의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T005,2,1,전선,P010157,격동의 20세기 서양,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T005,2,1,전선,P010159,조선시대의 일상과 문화,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T005,2,1,전선,P010160,한국 근현대의 일상,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T005,2,2,전선,P010158,중국고대문명의 탄생,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T005,2,2,전선,P010161,서양 고전 읽기,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T005,2,2,전선,P019002,한국 근현대의 라이벌,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T005,3,1,전선,P010173,"쇼군, 사무라이의 역사와 문화",3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T005,3,1,전선,P010174,서양의 건축과 미술,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T005,3,1,전선,P010175,중국인의 생활문화사,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T005,3,2,전선,P010178,르네상스와 종교개혁,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T005,3,2,전선,P010180,"문화유산 전시, 기획 실습 종합설계",3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T005,3,2,전선,P010183,"역사콘텐츠 기획, 제작 실습",3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T005,4,2,전선,P010186,테마로 보는 일본 역사 문화,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5636/subview.do,홈페이지 교육과정
+T006,1,1,전기,CTH0021,정보미디어와 리터러시,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,2,1,전필,P017018,지식의 세계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,2,1,전선,P010075,정보학의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,2,1,전선,P010077,분류의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,2,2,전선,P010060,기록관리의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,2,2,전선,P010165,공동체 아카이빙,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,2,2,전선,P010092,소셜데이터의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,3,2,전선,P010143,카테고리와 태그,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,4,1,전선,P010156,문화자원과 아카이브,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,2,2,전필,P017021,서지정보의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,2,2,전선,P010168,정보검색의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,3,1,전선,P010119,데이터베이스 기초,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,4,2,전필,P017023,도서관 데이터 구축 실습,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,2,1,전선,P010164,지식정보서비스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,3,1,전선,P010053,이용자인터페이스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,3,2,전선,P010169,정보시스템 설계와 평가,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,2,1,전선,P010166,도서관과 마을공동체,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,2,2,전선,P010170,어린이청소년 북 큐레이션,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,3,1,전선,P010155,출판과 책 생태계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,3,2,전선,P010055,문화콘텐츠와 저작권,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,3,2,전선,P010167,프로그램 기획과 평가,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,3,1,전필,P017019,지식문화경영,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,3,2,전필,P017020,도서관과 지식자원 관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,4,1,전필,P017011,문헌정보학 캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T006,4,2,전필,P017022,문헌정보학 현장실습,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5615/subview.do,홈페이지 교육과정
+T007,1,1,전기,CTH0016,디지털과 지식콘텐츠,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,2,1,전필,P018020,인문콘텐츠와 AI,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,2,1,전선,P010075,정보학의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,2,2,전필,P018004,메타데이터의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,2,1,전선,P010077,분류의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,3,1,전선,P010119,데이터베이스 기초,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,3,2,전선,P010169,정보시스템 설계와 평가,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,3,2,전선,P010143,카테고리와 태그,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,2,2,전선,P010092,소셜데이터의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,3,1,전필,P018013,학술커뮤니케이션의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,3,1,전선,P010164,지식정보서비스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,3,2,전선,P010055,문화콘텐츠와 저작권,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,3,2,전선,P010167,프로그램 기획과 평가,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,2,2,전선,P010060,기록관리의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,2,2,전선,P010165,공동체아카이빙,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,4,1,전선,P010156,문화자원과 아카이브,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,3,1,전선,P010053,이용자 인터페이스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,4,1,전필,P018010,디지털인문정보학 캡스톤 디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T007,4,2,전필,P018019,문화자원데이터리터러시,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5622/subview.do,홈페이지 교육과정
+T008,1,1,전기,CTH0013,동양화 기초회화,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,1,2,전필,P021002,기초필묵,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,1,2,전선,P022002,기초드로잉,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,2,1,전선,P020023,회화워크샵,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,2,1,전선,P020094,수묵기법Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,2,1,전선,P020101,서양미술사1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,2,1,전선,P020112,동양미술사: 동시대 시각미술 읽기 1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,2,1,전필,P021004,진채기법Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,2,1,전선,P022006,조형연구Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,2,1,전선,S020013,드로잉과 CAD,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,2,2,전선,P020013,조형연구Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,2,2,전선,P020015,진채기법Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,2,2,전선,P020102,서양미술사2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,2,2,전선,P020115,동양미술사: 동시대 시각미술 읽기 2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,2,2,전필,P021014,수묵기법Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,2,2,전선,S020082,AI 그래픽스 스튜디오,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,3,1,전선,P020020,현대미술사,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,3,1,전선,P020021,회화연구Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,3,1,전선,P020070,진채형상1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,3,1,전필,P021013,수묵형상Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,3,1,전선,P022005,에디션워크샵Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,3,2,전선,P020012,에디션워크샵Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,3,2,전선,P020088,미술현장 종합설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,3,2,전선,P020098,수묵조형실습,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,3,2,전선,P020116,한국미술사: AI 기반 시각문화 기획,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,3,2,전필,P021010,진채형상2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,3,2,전선,P022007,회화연구2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,4,1,전선,P020010,에디션연구Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,4,1,전선,P020085,창작연구Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,4,1,전선,P020086,진채창작연구Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,4,1,전선,P020097,수묵창작연구Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,4,2,전선,P020096,수묵창작연구Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,4,2,전필,P021012,진채창작연구Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T008,4,2,전선,P022008,에디션연구Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5650/subview.do,홈페이지 교육과정
+T009,1,1,전기,CTH0014,서양화 기초회화,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,1,2,전선,P021002,기초필묵,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,1,2,전필,P022002,기초드로잉,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,1,전선,P020023,회화워크샵,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,1,전선,P020094,수묵기법Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,1,전선,P020101,서양미술사1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,1,전선,P020112,동양미술사: 동시대 시각미술 읽기 1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,1,전선,P021004,진채기법Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,1,전필,P022006,조형연구Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,1,전선,S020013,드로잉과 CAD,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,2,전선,P020013,조형연구Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,2,전선,P020015,진채기법Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,2,전선,P020102,서양미술사2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,2,전선,P020115,동양미술사: 동시대 시각미술 읽기 2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,2,전선,P020117,회화워크샵Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,2,전선,P021014,수묵기법Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,2,2,전선,S020082,AI 그래픽스 스튜디오,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,3,1,전선,P020020,현대미술사,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,3,1,전선,P020021,회화연구Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,3,1,전선,P020070,진채형상1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,3,1,전선,P021013,수묵형상Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,3,1,전필,P022005,에디션워크샵Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,3,2,전선,P020012,에디션워크샵Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,3,2,전선,P020088,미술현장 종합설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,3,2,전선,P020098,수묵조형실습,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,3,2,전선,P020116,한국미술사: AI 기반 시각문화 기획,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,3,2,전선,P021010,진채형상2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,3,2,전필,P022007,회화연구2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,4,1,전선,P020010,에디션연구Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,4,1,전선,P020085,창작연구Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,4,1,전선,P020097,수묵창작연구Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,4,2,전선,P020096,수묵창작연구Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,4,2,전선,P021012,진채창작연구Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,4,2,전필,P022008,에디션연구Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T009,4,2,전필,P022010,창작연구Ⅱ(서양화),3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5657/subview.do,홈페이지 교육과정
+T010,1,1,전선,M020025,스토리텔링으로 본 역사와 문학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,1,1,전기,CTH0010,무용기본실기,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,1,1,전필,P023002,한국무용1-1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,1,2,전필,P023003,한국무용1-2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,2,1,전선,P020025,레파토리실습1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,2,1,전선,P020027,무용사,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,2,1,전선,P020076,무용장르1(발레),2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,2,1,전선,P020110,무용 컨디셔닝,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,2,1,전선,P020111,무용과 정보활용,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,2,1,전필,P023004,한국무용2-1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,2,2,전선,P020029,레파토리실습2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,2,2,전선,P020078,무용장르2(한국무용),2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,2,2,전선,P020103,무용음악의 활용,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,2,2,전선,P020108,동작개발과 구성,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,2,2,전선,P020109,무대연기,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,2,2,전필,P023005,한국무용2-2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,3,1,전선,P020033,레파토리실습3,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,3,1,전선,P020035,무용교육론,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,3,1,전선,P020080,무용장르3(현대무용),2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,3,1,전선,P020113,무대조명 및 장치,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,3,1,전필,P023006,한국무용3-1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,3,2,전선,P020037,레파토리실습4,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,3,2,전선,P020040,무용교수학습방법,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,3,2,전선,P020104,무용장르4(뮤지컬 댄스),2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,3,2,전선,P020105,무용영상의 활용,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,3,2,전필,P023001,무대공연실습(한국무용),3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,4,1,전선,P020041,작품제작실습1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,4,1,전선,P020043,무용기능학,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,4,1,전선,P020087,무용교육프로그램개발 캡스톤디자인,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,4,1,전선,P020092,유아발레,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,4,1,전선,P020114,무용 감상 및 비평,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,4,2,전선,P020045,작품제작실습2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,4,2,전선,P020046,문화예술교육현장의 이해와 실습,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,4,2,전선,P020106,무대분장,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T010,4,2,전선,P020107,바디 컨디셔닝,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5664/subview.do,홈페이지 교육과정
+T011,1,1,전기,CTH0010,무용기본실기,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,1,1,전필,P024002,현대무용1-1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,1,2,전필,P024003,현대무용1-2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,2,1,전선,P020025,레파토리실습1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,2,1,전선,P020027,무용사,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,2,1,전선,P020076,무용장르1(발레),2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,2,1,전선,P020110,무용 컨디셔닝,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,2,1,전선,P020111,무용과 정보활용,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,2,1,전필,P024004,현대무용2-1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,2,2,전선,P020029,레파토리실습2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,2,2,전선,P020078,무용장르2(한국무용),2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,2,2,전선,P020103,무용음악의 활용,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,2,2,전선,P020108,동작개발과 구성,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,2,2,전선,P020109,무대연기,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,2,2,전필,P024005,현대무용2-2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,3,1,전선,P020033,레파토리실습3,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,3,1,전선,P020035,무용교육론,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,3,1,전선,P020080,무용장르3(현대무용),2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,3,1,전선,P020113,무대조명 및 장치,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,3,1,전필,P024006,현대무용3-1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,3,2,전선,P020037,레파토리실습4,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,3,2,전선,P020040,무용교수학습방법,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,3,2,전선,P020104,무용장르4(뮤지컬 댄스),2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,3,2,전선,P020105,무용영상의 활용,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,3,2,전필,P024001,무대공연실습(현대무용),3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,4,1,전선,P020041,작품제작실습1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,4,1,전선,P020043,무용기능학,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,4,1,전선,P020087,무용교육프로그램개발 캡스톤디자인,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,4,1,전선,P020092,유아발레,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,4,1,전선,P020114,무용 감상 및 비평,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,4,2,전선,P020045,작품제작실습2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,4,2,전선,P020046,문화예술교육현장의 이해와 실습,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,4,2,전선,P020106,무대분장,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T011,4,2,전선,P020107,바디 컨디셔닝,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/HmnArt/5671/subview.do,홈페이지 교육과정
+T013,1,1,전선,M020037,비즈니스 데이터 사이언스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,1,2,전선,M020022,통계로 읽어보는 빅데이터,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,1,1,전기,CTS0001,글로벌시대의 국제통상,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,2,1,전선,R010019,경제학원론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,2,1,전필,R011007,국제무역학원론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,2,2,전선,R010020,데이터통계분석과 비즈니스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,2,2,전선,R010076,무역영어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,2,2,전필,R011003,컴퓨터활용과 무역정보처리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,2,2,전필,R011004,국제무역실무론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,3,1,전선,R010024,국제무역대금결제론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,3,1,전선,R010109,사회과학 프리인턴십,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,3,1,전필,R011005,국제무역운송론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,3,1,전필,R011008,무역법규론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,3,2,전선,R010023,국제무역보험론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,3,2,전선,R010030,글로벌기업가정신,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,3,2,전선,R010074,무역시장분석,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,4,1,전선,P010138,Business English,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,4,1,전필,R011010,무역환경 데이터분석,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,4,2,전선,R010029,금융파생상품론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,4,2,전선,R010075,국제통상정책론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T013,4,2,전필,R011009,무역 시뮬레이션 종합설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5262/subview.do,홈페이지 교육과정
+T014,1,1,전선,M020037,비즈니스 데이터 사이언스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,1,2,전선,M020022,통계로 읽어보는 빅데이터,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,1,1,전기,CTS0002,글로벌 비즈니스 마인드,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,2,1,전선,R010019,경제학원론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,2,1,전필,R012003,국제경영학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,2,1,전필,R012006,글로벌비즈니스트렌드,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,2,1,전필,R012012,디지털마케팅,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,2,2,전선,R010020,데이터통계분석과 비즈니스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,2,2,전필,R012009,글로벌시대 경영학 프리캡스톤,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,3,1,전선,R010022,재무관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,3,1,전선,R010109,사회과학 프리인턴십,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,3,1,전필,R012010,국제마케팅캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,3,2,전선,R010023,국제무역보험론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,3,2,전선,R010030,글로벌기업가정신,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,3,2,전선,R010074,무역시장분석,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,3,2,전필,R012004,국제재무관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,3,2,전필,R012011,글로벌비즈니스프리인턴십,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,4,1,전선,R010027,글로벌비즈니스 케이스스터디,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,4,1,전선,R010104,글로벌비즈니스캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,4,2,전선,R010029,금융파생상품론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T014,4,2,전선,R010112,현장주도비즈니스종합설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5269/subview.do,홈페이지 교육과정
+T020,1,1,전선,M020037,비즈니스 데이터 사이언스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,1,1,전선,P026015,다문화사회의 도시공간 탐구,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,1,2,전선,M020022,통계로 읽어보는 빅데이터,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,1,2,전선,M020035,세계 속의 코리아타운 메타버스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,1,1,전기,CTS0015,스마트도시와 교통,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,2,1,전선,R010080,도시 및 환경법,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,2,1,전필,R018008,도시계획론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,2,2,전선,R010107,도시경제와 입지분석,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,2,2,전필,R018012,교통계획,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,3,1,전선,R010091,공간지리정보체계론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,3,1,전필,R018009,교통분석및설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,3,1,전필,R018014,지속가능도시개발론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,3,2,전선,R010082,대중교통계획 및 운영,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,3,2,전필,R018011,도시설계와단지계획,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,3,2,전필,R018015,지역개발계획과 사회공헌,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,4,1,전선,R010079,도시 및 부동산정책론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T020,4,1,전선,R010083,교통시설과 안전,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5323/subview.do,홈페이지 교육과정
+T021,1,1,전선,M020037,비즈니스 데이터 사이언스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,1,2,전선,M020022,통계로 읽어보는 빅데이터,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,1,1,전기,CTS0009,경영학의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,1,2,전선,R010114,비즈니스 애널리틱스 개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,2,1,전선,R010013,재무관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,2,1,전선,R010018,기업윤리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,2,1,전선,R010056,조직행동론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,2,1,전선,R010061,경영정보학원론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,2,2,전선,R010014,회계원리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,2,2,전선,R010055,서비스운영관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,2,2,전선,R010057,마케팅원론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,2,2,전선,R010063,기업가정신,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,2,2,전필,R019003,인적자원관리론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,3,1,전선,R010015,관리회계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,3,1,전선,R010065,하이테크마케팅,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,3,1,전선,R010109,사회과학 프리인턴십,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,3,1,전선,R012010,국제마케팅캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,3,1,전필,R019004,유통관리론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,3,1,전필,R019005,경영전략,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,3,2,전선,R010016,금융기관론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,3,2,전선,R010058,거시조직론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,3,2,전선,R010059,소비자행동론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,3,2,전선,R010066,서비스사이언스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,3,2,전선,R010115,비즈니스 데이터마이닝 캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,3,2,전필,R019007,마케팅커뮤니케이션,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,3,2,전필,R019009,노사관계론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,4,1,전선,R010073,고급회계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,4,1,전필,R019006,서비스품질경영,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,4,1,전필,R019011,서비스마케팅 캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,4,1,전필,R019012,신상품 마케팅전략,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T021,4,2,전선,R010117,마케팅프리인턴십,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5330/subview.do,홈페이지 교육과정
+T022,1,1,전선,M020026,AI를 이용한 주식가치평가,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,1,1,전선,M020037,비즈니스 데이터 사이언스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,1,2,전선,M020022,통계로 읽어보는 빅데이터,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,1,1,전기,CTS0011,회계의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,1,2,전선,R010114,비즈니스 애널리틱스 개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,2,1,전선,R010013,재무관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,2,1,전선,R010018,기업윤리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,2,1,전선,R010056,조직행동론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,2,1,전선,R010061,경영정보학원론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,2,2,전선,R010014,회계원리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,2,2,전선,R010057,마케팅원론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,2,2,전선,R010063,기업가정신,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,3,1,전선,R010015,관리회계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,3,1,전선,R010065,하이테크마케팅,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,3,1,전선,R019005,경영전략,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,3,2,전선,R010016,금융기관론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,3,2,전선,R010058,거시조직론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,3,2,전선,R010059,소비자행동론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,3,2,전선,R010066,서비스사이언스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,3,2,전선,R010115,비즈니스 데이터마이닝 캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T022,4,1,전선,R010073,고급회계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5346/subview.do,홈페이지 교육과정
+T023,1,1,전선,M020037,비즈니스 데이터 사이언스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,1,2,전선,M020022,통계로 읽어보는 빅데이터,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,1,1,전기,CTS0018,비즈니스 애널리틱스의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,1,2,전선,R010114,비즈니스 애널리틱스 개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,2,1,전선,R010013,재무관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,2,1,전선,R010018,기업윤리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,2,1,전선,R010056,조직행동론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,2,1,전선,R010061,경영정보학원론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,2,2,전선,R010014,회계원리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,2,2,전선,R010055,서비스운영관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,2,2,전선,R010057,마케팅원론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,2,2,전선,R010063,기업가정신,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,3,1,전선,R010015,관리회계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,3,1,전선,R010065,하이테크마케팅,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,3,2,전선,R010016,금융기관론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,3,2,전선,R010058,거시조직론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,3,2,전선,R010059,소비자행동론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,3,2,전선,R010066,서비스사이언스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,3,2,전선,R010115,비즈니스 데이터마이닝 캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,4,1,전선,R010073,고급회계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,4,1,전선,R019006,서비스품질경영,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T023,4,2,전선,R010064,공급사슬전략,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/SclScn/5338/subview.do,홈페이지 교육과정
+T032,2,1,전필,W050046,AI와 HCI,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T032,2,1,전선,T020073,디자인과인간심리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T032,1,1,전기,CTA0016,기초미디어디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T032,3,1,전선,T020074,인포그래픽-캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T032,3,1,전선,T020077,레이아웃디자인-캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T032,3,2,전선,T020083,커뮤니케이션그래픽-캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T032,3,1,전선,T020006,인터랙티브 미디어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T032,3,2,전필,T02B013,모바일인터페이스종합설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T032,3,2,전선,T02C018,그래픽디자인-캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T032,2,1,전선,T022012,AI영상 이미지 제작 스튜디오,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T032,2,2,전선,T020076,영상디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T032,3,1,전선,T020038,디자인공예 및 논리 논술,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T032,3,2,전선,T020039,디자인공예 교육론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T032,3,2,전선,T020040,디자인공예 교재연구 및 지도법,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5126/subview.do,홈페이지 교육과정
+T033,1,1,전기,CTA0017,기초시각디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,2,2,전선,T020078,타이포그래피,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,2,2,전필,T020070,구조와표현,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,3,2,전선,T020018,컬러와 패턴디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,3,1,전선,T020077,레이아웃디자인-캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,3,2,전필,T02C018,그래픽디자인-캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,3,2,전선,T020083,커뮤니케이션그래픽-캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,2,1,전필,T02C011,크리에이티브워크숍,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,2,1,전선,T020061,사진과디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,2,1,전선,T020073,디자인과인간심리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,3,1,전필,T02C015,패키지디자인-캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,3,1,전선,T020074,인포그래픽-캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,3,2,전선,T020071,브랜드디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,3,1,전선,T020038,디자인공예 및 논리 논술,2,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,3,2,전선,T020039,디자인공예 교육론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+T033,3,2,전선,T020040,디자인공예 교재연구 및 지도법,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5147/subview.do,홈페이지 교육과정
+C01,3,1,전선,W520021,살롱헤어 컬러,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,3,1,전선,W520024,뷰티트렌드 메이크업,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,3,1,전선,W520026,뷰티외국어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,3,1,전선,W520034,뷰티소셜미디어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,3,1,전선,W520037,살롱테라피,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,3,1,전선,W520039,뷰티이미지메이킹,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,3,2,전선,W030028,뷰티교육설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,3,2,전선,W520004,살롱헤어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,3,2,전선,W520027,아트캐릭터 메이크업,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,3,2,전선,W520033,뷰티이커머스마케팅,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,3,2,전선,W520046,미용학개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,3,2,전선,W520050,두피모발케어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,3,2,전선,W520054,살롱에스테틱 캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,4,1,전선,W030030,뷰티교육콘텐츠,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,4,1,전선,W520008,뷰티작품기획,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,4,1,전선,W520031,뷰티응용그래픽,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,4,1,전선,W520047,트리콜로지스트,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,4,1,전선,W520048,뷰티아트 캡스톤디자인1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,4,1,전선,W520051,뷰티 브랜드 캡스톤디자인1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,4,2,전선,W520020,뷰티 사진,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,4,2,전선,W520043,뷰티프로젝트,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,4,2,전선,W520049,뷰티아트 캡스톤디자인2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,4,2,전선,W520052,뷰티 브랜드 캡스톤디자인2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+C01,4,2,전선,W520053,뷰티테크,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Design/5189/subview.do,홈페이지 교육과정
+T039,1,2,전선,M020044,온디바이스 인공지능 실습,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,1,1,전기,CTE0003,전자공학의 기초,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,2,1,전선,V030021,전자기학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,2,1,전선,V030051,공학수학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,2,1,전선,V030052,프로그래밍언어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,2,1,전필,V031011,논리회로,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,2,1,전필,V031014,회로이론 Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,2,1,전선,V035001,반도체소자,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,2,2,전선,V030023,전기전자회로실험,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,2,2,전선,V030053,디지털회로 실험,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,2,2,전선,V030055,회로이론 Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,2,2,전필,V031013,신호 및 시스템,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,3,1,전선,V030026,제어공학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,3,1,전선,V030056,자료구조,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,3,1,전선,V030058,디지털 신호처리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,3,1,전필,V031006,컴퓨터구조,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,3,1,전필,V031012,통신공학 Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,3,2,전선,V030025,마이크로프로세서실험,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,3,2,전선,V030059,통신공학 Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,3,2,전선,V030060,데이터통신 및 컴퓨터네트워크,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,3,2,전선,V030061,디지털영상처리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,3,2,전선,V030062,임베디드시스템,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,4,1,전선,V030046,전자종합설계프로젝트,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,4,2,전선,V030027,무선통신공학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T039,4,2,전선,V030037,인공지능,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4917/subview.do,홈페이지 교육과정
+T040,1,1,전기,CTE0025,시스템 반도체의 기초,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,2,1,전선,V030021,전자기학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,2,1,전선,V030051,공학수학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,2,1,전선,V030052,프로그래밍언어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,2,1,전선,V031014,회로이론 Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,2,1,전필,V035001,반도체소자,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,2,2,전선,V030023,전기전자회로실험,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,2,2,전선,V030053,디지털회로 실험,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,2,2,전선,V030055,회로이론 Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,2,2,전선,V030070,차세대 반도체소자,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,2,2,전필,V035006,전자회로,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,3,1,전선,V030026,제어공학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,3,1,전선,V030056,자료구조,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,3,1,전선,V030058,디지털 신호처리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,3,1,전필,V035003,반도체공정,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,3,1,전필,V035007,디지털집적회로,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,3,2,전선,V030025,마이크로프로세서실험,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,3,2,전선,V030062,임베디드시스템,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,3,2,전필,V035004,아날로그집적회로,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,3,2,전필,V035005,반도체센서,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,4,1,전선,V030063,시스템반도체설계및실습,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,4,1,전선,V030068,시스템반도체캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,4,2,전선,V030037,인공지능,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T040,4,2,전선,V030065,SoC캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4924/subview.do,홈페이지 교육과정
+T043,1,1,전기,CTE0028,산업공학개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,1,2,전선,V070026,공학확률과 통계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,2,1,전필,V074010,공학경제개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,2,1,전선,V070044,공학프로그래밍,1,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,2,2,전필,V074012,경영과학Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,2,1,전필,V074009,인간공학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,3,1,전필,V074014,공학통계응용,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,3,1,전선,V070072,품질 및 공정관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,3,2,전필,V074005,안전관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,2,1,전선,V070045,데이터베이스 설계 및 활용,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,3,1,전선,V076004,인공지능의 이해와 활용,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,4,1,전선,V070067,산업시스템공학 캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,4,2,전선,V070078,CRM,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,2,2,전선,V073016,기술경영,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,3,1,전선,V070068,경영과학Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,3,2,전필,V074011,시스템 시뮬레이션,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,2,2,전필,V074013,생산경영,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,2,2,전선,V070075,디자인과 제조,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,2,2,전선,V070074,제조 공정 및 자동화,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,3,1,전선,V072007,물류경영,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,3,2,전선,V070073,SAP 생산 프로세스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,2,2,전선,V070077,프로세스혁신,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T043,4,1,전선,M033013,SAP 구매 프로세스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/4994/subview.do,홈페이지 교육과정
+T044,1,1,전기,CTE0029,데이터리터러시,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,1,2,전선,V070026,공학확률과 통계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,2,1,전필,V076009,데이터공학 선형대수,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,2,1,전선,V070044,공학프로그래밍,1,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,2,1,전선,V070045,데이터베이스 설계 및 활용,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,4,1,전선,V070069,기업데이터프로그래밍1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,4,1,전선,V070070,기업데이터프로그래밍2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,4,2,전선,V070071,기업데이터캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,2,1,전필,V076017,생성형 AI와 비즈니스 애널리틱스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,3,1,전필,V076004,인공지능의 이해와 활용,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,3,1,전필,V076016,데이터 시각화와 비즈니스 인텔리전스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,3,2,전필,V076012,인공지능 응용,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,2,2,전선,V074012,경영과학Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,3,1,전선,V070068,경영과학Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,3,2,전필,V076015,비즈니스 애널리틱스 응용,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,4,1,전선,V070067,산업시스템공학 캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,3,1,전선,V071014,특허정보 분석 및 활용,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,3,2,전필,V076003,생산 빅데이터,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T044,4,2,전선,V070078,CRM,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/Engineering/5022/subview.do,홈페이지 교육과정
+T049,1,1,전기,Y050001,미래모빌리티개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,2,1,전선,Y050031,공학물리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,2,1,전선,Y050005,모빌리티 공학수학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,2,2,전선,Y050019,선형대수,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,1,2,전선,Y050003,C 프로그래밍,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,2,1,전선,Y050006,모빌리티 프로그래밍 실습,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,2,2,전선,Y050022,자료구조 및 알고리즘,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,2,2,전선,Y050021,확률 및 랜덤프로세스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,2,1,전필,Y050007,모빌리티 전기전자회로,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,2,1,전필,Y050008,논리회로 및 컴퓨터구조,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,2,2,전선,Y050023,모빌리티 제어설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,1,1,전선,Y050002,모빌리티 창의설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,2,2,전필,Y050018,기초역학Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,3,1,전필,Y050013,기초역학Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,3,2,전선,Y050027,기계제품설계(CAD),3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,3,1,전선,Y050012,모빌리티 제어공학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,3,1,전선,Y050010,센서처리와 모터제어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,3,1,전선,Y050011,임베디드시스템 및 운영체제,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,3,2,전선,Y050026,모빌리티 전자제어유닛 실습,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,2,2,전필,Y050009,인공지능 및 머신러닝 개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,3,1,전선,Y050025,인공지능 및 머신러닝 실습,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,3,2,전선,M020041,Physical AI & 모빌리티 시뮬레이션,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,4,1,전선,Y050015,모빌리티SW공학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,3,2,전필,Y050035,자율주행 캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,3,2,전선,Y050024,모빌리티 센서 응용설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,4,1,전선,Y050014,이동로봇과ROS,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,4,1,전선,Y050016,드론 및UAM,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,1,2,전선,Y050032,스마트모빌리티와 지역현안문제해결,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,3,1,전선,Y050033,스마트모빌리티 실증랩,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,4,1,전선,Y050017,모빌리티 종합설계 프로젝트,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,4,2,전선,Y050030,모빌리티 서비스 응용,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T049,4,2,전선,Y050029,모빌리티 통신,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/CreCon/2798/subview.do,홈페이지 교육과정
+T052,1,1,전기,W030001,미용학개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,1,1,전필,W030002,뷰티디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,1,1,전필,W030003,뷰티트렌드,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,1,1,전기,W030004,뷰티이미지메이킹,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,1,2,전필,W030005,커트기초실습,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,1,2,전필,W030006,메이크업기초,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,1,2,전필,W030011,네일뷰티디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,1,2,전기,W030038,뷰티서비스실무론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,2,1,전선,W030014,뷰티색채학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,2,1,전선,W030015,뷰티기초실무Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,2,1,전선,W030016,뷰티일러스트레이션,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,2,1,전기,W030035,두피모발과학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,2,2,전선,W030017,응용메이크업,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,2,2,전필,W030018,기초헤어컬러,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,2,2,전선,W030019,뷰티기초실무Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,2,2,전선,W030020,뷰티경영학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,3,1,전선,W030021,뷰티필드스터디1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,3,1,전필,W030022,기초에스테틱,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,3,1,전필,W030023,메이크업 아트,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,3,1,전선,W030024,공중보건과 안전위생,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,3,1,전선,W520034,뷰티소셜미디어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,3,2,전선,S030109,뷰티상품기획,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,3,2,전선,W030026,응용에스테틱,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,3,2,전필,W030028,뷰티교육설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,3,2,전선,W030037,뷰티코스메틱의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,3,2,전필,W030039,뷰티필드스터디2(캡스톤디자인),3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,3,2,전선,W520033,뷰티이커머스마케팅,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,4,1,전선,W030029,뷰티필드스터디3,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,4,1,전선,W030030,뷰티교육콘텐츠,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,4,1,전선,W030031,뷰티스타트업,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,4,1,전필,W030032,뷰티캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,4,2,전선,S030113,뷰티글로벌마케팅,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,4,2,전선,W030033,뷰티필드스터디4,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,4,2,전선,W030040,뷰티연구방법론종합설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T052,4,2,전선,W520020,뷰티 사진,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/739/subview.do,홈페이지 교육과정
+T053,1,1,전기,W040002,문제해결방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,1,1,전기,W040004,조사방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,1,1,전기,W040020,비즈니스프로세스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,1,1,전기,W040038,컨설팅개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,1,2,전선,W040005,프로세스혁신,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,1,2,전필,W040010,리스크관리론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,1,2,전필,W040011,지식재산권개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,1,2,전필,W040039,컨설팅방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,2,1,전선,W040022,생산관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,2,1,전필,W040023,기술경영,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,2,1,전필,W040025,재무회계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,2,1,전선,W040031,인사관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,2,2,전선,W040026,노사관계론과 노동법,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,2,2,전선,W040034,관리 및 원가회계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,2,2,전선,W040041,ESG경영컨설팅방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,2,2,전선,W040045,스마트물류 관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,3,1,전선,W040012,마케팅전략 컨설팅방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,3,1,전필,W040013,성과관리방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,3,1,전필,W040014,기업진단방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,3,1,전선,W040046,기업세무컨설팅방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,3,2,전필,W040015,기업가치전략 컨설팅방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,3,2,전선,W040016,HRM&D 컨설팅방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,3,2,전선,W040018,비즈니스 모델 컨설팅방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,3,2,전필,W040024,기업진단 프로젝트 종합설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,3,2,전선,W040043,경영전략수립컨설팅방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,3,2,전필,W040044,중소기업법,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,4,1,전필,W040029,경영전략수립 프로젝트 종합설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,4,1,전선,W040032,벤처창업 컨설팅실무,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,4,1,전선,W040033,생산성혁신 컨설팅실무,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T053,4,1,전선,W040042,재무회계시스템컨설팅실무,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/742/subview.do,홈페이지 교육과정
+T054,1,1,전선,M039003,디지털 촬영 입문,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,1,2,전선,M039001,영상촬영 스튜디오,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,1,2,전선,M039002,사진촬영 스튜디오,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,1,1,전선,W050002,색채와 미디어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,1,1,전기,W050006,소비자심리와 디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,1,1,전기,W050011,디자인 역사와 문화,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,1,1,전필,W050035,기초평면디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,1,2,전기,W050036,2D컴퓨터그래픽,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,1,2,전필,W050037,타이포그래피,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,1,2,전필,W050040,기초입체디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,1,2,전기,W050046,AI와 HCI,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,2,1,전선,W050017,소셜비즈니스마케팅,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,2,1,전필,W050026,레이아웃 디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,2,1,전선,W050027,패키지디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,2,1,전필,W050038,영상디자인기초,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,2,2,전선,W050013,사용자경험 프로토타이핑,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,2,2,전선,W050014,미디어스토리텔링디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,2,2,전필,W050015,브랜드전략,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,2,2,전기,W050042,GUI,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,3,1,전필,W050019,서비스경험디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,3,1,전선,W050028,3D컴퓨터그래픽,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,3,1,전필,W050039,UX디자인 방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,3,1,전선,W050045,디자인매니지먼트(캡스톤디자인),3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,3,2,전선,W050022,UX디자인 사례분석,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,3,2,전선,W050023,브랜드디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,3,2,전선,W050024,모션그래픽,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,3,2,전선,W050041,인포메이션디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,4,1,전선,W050029,디자인 포트폴리오,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,4,1,전선,W050030,APP개발 종합설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,4,1,전선,W050047,미디어융합프로젝트1(캡스톤디자인),3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,4,2,전선,W050043,디자인 직업세계 탐색과 창업(캡스톤디자인),3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,4,2,전선,W050044,편집디자인종합설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T054,4,2,전선,W050048,미디어융합프로젝트2(캡스톤디자인),3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/745/subview.do,홈페이지 교육과정
+T055,1,1,전기,W060001,행정의 이론과 실제,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,1,1,전기,W060002,법학 개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,1,1,전필,W060003,민법총칙,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,1,1,전필,W060041,정책학개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,1,2,전기,W060005,법과 사회,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,1,2,전필,W060007,기초행정통계론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,1,2,전필,W060008,행정사무실무,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,1,2,전기,W060019,헌법의 이론과 실제,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,2,1,전필,W060011,조직과 사회,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,2,1,전선,W060038,데이터분석 개론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,2,1,전필,W060042,헌법실무,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,2,1,전선,W060048,행정법1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,2,1,전선,W060057,경영정보시각화 Tableau(프리인턴십),3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,2,2,전필,W060017,행정구제실무,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,2,2,전선,W060028,조직데이터 관리 프로젝트,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,2,2,전선,W060039,사회보장법 실무,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,2,2,전필,W060045,행정조사방법론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,3,1,전선,W060043,지방자치와 법,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,3,1,전선,W060050,조직행동의 이해,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,3,1,전선,W060051,행정법2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,3,1,전선,W060056,전략적 성과관리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,3,2,전선,W060024,행정과 빅데이터,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,3,2,전선,W060037,환경과 법,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,3,2,전선,W060044,공법실무,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,3,2,전선,W060054,공공정책세미나,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,4,1,전선,W060046,인사행정론,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,4,1,전선,W060052,노동법,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,4,1,전선,W060055,정부와 재정,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,4,2,전선,W060034,법과 여성,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,4,2,전선,W060053,정부프로젝트관리 종합설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T055,4,2,전필,W060058,현대사회와 법문제연구 종합설계,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/733/subview.do,홈페이지 교육과정
+T056,1,1,전기,W080001,인공지능기초,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,1,1,전기,W080002,파이썬 프로그래밍,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,1,1,전선,W080013,컴퓨터구조,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,1,1,전선,W080024,데이터통신,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,1,1,전선,W080034,NVIDIA DLI(프리인턴십),3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,1,2,전선,W080012,웹프로그래밍,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,1,2,전필,W080015,C프로그래밍,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,1,2,전선,W080016,AI를 위한 기초수학Ⅰ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,1,2,전기,W080035,데이터사이언스기초,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,2,1,전선,W080003,AI를 위한 기초수학Ⅱ,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,2,1,전필,W080004,데이터마이닝,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,2,1,전필,W080019,객체지향프로그래밍,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,2,1,전선,W080020,운영체제,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,2,2,전선,W080010,생성형 AI의 이해와 활용,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,2,2,전선,W080021,자료구조 및 알고리즘,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,2,2,전필,W080023,데이터베이스,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,2,2,전선,W080029,웹프레임워크1,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,3,1,전필,W080025,데이터사이언스 프로그래밍,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,3,1,전필,W080026,머신러닝과 딥러닝,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,3,1,전선,W080027,웹프레임워크2,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,3,1,전필,W080028,소프트웨어공학,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,3,2,전선,W080030,자연어처리,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,3,2,전선,W080031,컴퓨터비전,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,3,2,전선,W080032,모바일 프로그래밍,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,3,2,전필,W080033,오픈소스소프트웨어,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,3,2,전선,W080036,AI 3D 콘텐츠 프로그래밍,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T056,4,1,전필,W080008,AI 융합 캡스톤디자인,3,웹사이트 공개 교육과정,https://www.hansung.ac.kr/futureplus/748/subview.do,홈페이지 교육과정
+T019,1,1,전기,CTS0007,부동산학의 이해,3,2024~2025 강의시간표,,강의시간표 추정
+T019,2,1,전기,R017003,부동산경제론,3,2024~2025 강의시간표,,강의시간표 추정
+T019,2,1,전필,R017011,부동산사법,3,2024~2025 강의시간표,,강의시간표 추정
+T019,2,1,전선,R010032,부동산회계론,3,2024~2025 강의시간표,,강의시간표 추정
+T019,3,1,전필,R017005,부동산시장분석론,3,2024~2025 강의시간표,,강의시간표 추정
+T019,3,1,전필,R018008,도시계획론,3,2024~2025 강의시간표,,강의시간표 추정
+T019,3,1,전선,R010036,부동산조세론,3,2024~2025 강의시간표,,강의시간표 추정
+T019,4,1,전선,R010079,도시 및 부동산정책론,3,2024~2025 강의시간표,,강의시간표 추정
+T019,4,1,전선,R010093,부동산시설관리론,3,2024~2025 강의시간표,,강의시간표 추정
+T019,2,1,전선,R010013,재무관리,3,2024~2025 강의시간표,,강의시간표 추정
+T019,2,2,전기,R017004,부동산공법론,3,2024~2025 강의시간표,,강의시간표 추정
+T019,2,2,전필,R017001,부동산과 컴퓨터,3,2024~2025 강의시간표,,강의시간표 추정
+T019,3,2,전필,R017009,부동산투자금융론,3,2024~2025 강의시간표,,강의시간표 추정
+T019,3,2,전필,R010069,부동산권리분석 및 경매,3,2024~2025 강의시간표,,강의시간표 추정
+T019,4,2,전선,R010088,감정평가론,3,2024~2025 강의시간표,,강의시간표 추정
+T019,4,2,전필,R017010,부동산개발캡스톤디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T019,3,1,전선,R010072,지적학 및 지적측량,3,2024~2025 강의시간표,,강의시간표 추정
+T019,4,1,전선,R010091,공간지리정보체계론2),3,2024~2025 강의시간표,,강의시간표 추정
+T024,1,1,전기,CTA0001,패션비지니스 이해,3,2024~2025 강의시간표,,강의시간표 추정
+T024,2,1,전필,T011003,패션마케팅,3,2024~2025 강의시간표,,강의시간표 추정
+T024,2,1,전선,T010004,패션시장조사,3,2024~2025 강의시간표,,강의시간표 추정
+T024,3,1,전선,T011006,패션유통관리,3,2024~2025 강의시간표,,강의시간표 추정
+T024,3,1,전필,T011005,패션머천다이징프로세스,3,2024~2025 강의시간표,,강의시간표 추정
+T024,3,1,전선,T010014,의복사회심리,3,2024~2025 강의시간표,,강의시간표 추정
+T024,4,1,전필,T011011,패션창업 캡스톤디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T024,4,1,전선,T010027,패션리더십,3,2024~2025 강의시간표,,강의시간표 추정
+T024,2,1,전선,T012003,의복구성(패션디자인트랙),3,2024~2025 강의시간표,,강의시간표 추정
+T024,2,2,전필,T011009,패션소재기획,3,2024~2025 강의시간표,,강의시간표 추정
+T024,2,2,전필,T010008,패션브랜드와 커뮤니케이션,3,2024~2025 강의시간표,,강의시간표 추정
+T024,2,2,전선,T010029,패션데이터 어낼리틱스,3,2024~2025 강의시간표,,강의시간표 추정
+T024,3,2,전필,T011007,패션리테일링(영어강좌),3,2024~2025 강의시간표,,강의시간표 추정
+T024,3,2,전필,T010019,소비자행동,3,2024~2025 강의시간표,,강의시간표 추정
+T024,3,2,전선,T010023,글로벌패션시스템,3,2024~2025 강의시간표,,강의시간표 추정
+T024,4,2,전필,T011010,온라인 패션스타트업 캡스톤디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T024,2,1,전필,T010005,의류소재의이해,3,2024~2025 강의시간표,,강의시간표 추정
+T024,3,1,전선,T010030,패션포토,3,2024~2025 강의시간표,,강의시간표 추정
+T028,1,1,전기,CTA0008,인테리어디자인과 코디네이션,3,2024~2025 강의시간표,,강의시간표 추정
+T028,2,1,전기,T025011,기초공간디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T028,2,1,전선,T020013,드로잉과 CAD,3,2024~2025 강의시간표,,강의시간표 추정
+T028,3,1,전필,T025008,실내디자인 종합설계,3,2024~2025 강의시간표,,강의시간표 추정
+T028,3,1,전선,T020042,한국전통디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T028,4,1,전필,T028001,실내디자인 스튜디오,3,2024~2025 강의시간표,,강의시간표 추정
+T028,4,1,전필,TO25001,취업과 포트폴리오,3,2024~2025 강의시간표,,강의시간표 추정
+T028,3,1,전선,T024006,인포메이션디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T028,2,2,전선,T020014,3D MAX,3,2024~2025 강의시간표,,강의시간표 추정
+T028,2,2,전필,T025009,홈인테리어디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T028,3,2,전필,T025010,레스토랑디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T028,4,2,전필,T025002,실내디자인과 창업,3,2024~2025 강의시간표,,강의시간표 추정
+T029,1,1,전기,CTA0009,VMD와 전시무대디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T029,2,1,전필,T026003,공간 조형,3,2024~2025 강의시간표,,강의시간표 추정
+T029,2,1,전선,T020023,디자인컨셉,3,2024~2025 강의시간표,,강의시간표 추정
+T029,3,1,전필,T026010,전시디자인 스튜디오 1,3,2024~2025 강의시간표,,강의시간표 추정
+T029,4,1,전필,T026012,브랜드숍디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T029,4,1,전필,T026008,VMD창업과 실무 캡스톤디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T029,2,2,전필,T026009,VMD스튜디오,3,2024~2025 강의시간표,,강의시간표 추정
+T029,2,2,전선,T020007,가구디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T029,3,2,전필,T026011,전시디자인 스튜디오2,3,2024~2025 강의시간표,,강의시간표 추정
+T029,3,2,전선,T020018,컬러와 패턴디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T029,4,2,전필,T026002,디스플레이 취업,3,2024~2025 강의시간표,,강의시간표 추정
+T029,1,2,전기,CTA0013,뷰티디자인기초,3,2024~2025 강의시간표,,강의시간표 추정
+T029,1,2,전기,T030104,기초메이크업,3,2024~2025 강의시간표,,강의시간표 추정
+T029,2,2,전필,T030108,기초헤어,3,2024~2025 강의시간표,,강의시간표 추정
+T029,2,2,전필,T030119,바디트리트먼트,3,2024~2025 강의시간표,,강의시간표 추정
+T029,2,2,전선,T030102,뷰티일러스트레이션,3,2024~2025 강의시간표,,강의시간표 추정
+T029,3,2,전필,T030105,헤어 및 두피관리,3,2024~2025 강의시간표,,강의시간표 추정
+T029,3,2,전필,T030132,뷰티현장프리인턴십,3,2024~2025 강의시간표,,강의시간표 추정
+T029,3,2,전필,T030109,뷰티상품기획,3,2024~2025 강의시간표,,강의시간표 추정
+T029,3,2,전필,T030116,응용에스테틱,3,2024~2025 강의시간표,,강의시간표 추정
+T029,3,2,전선,T030117,캐릭터메이크업,3,2024~2025 강의시간표,,강의시간표 추정
+T029,3,2,전선,T030120,뷰티포트폴리오,3,2024~2025 강의시간표,,강의시간표 추정
+T029,4,2,전선,T030123,아유르베다,3,2024~2025 강의시간표,,강의시간표 추정
+T029,4,2,전선,T030121,트렌드메이크업,3,2024~2025 강의시간표,,강의시간표 추정
+T029,4,2,전선,T030122,업스타일,3,2024~2025 강의시간표,,강의시간표 추정
+T029,4,2,전선,T030113,뷰티글로벌마케팅,3,2024~2025 강의시간표,,강의시간표 추정
+T029,2,2,전선,T020002,소비자심리와디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T029,3,2,전선,T020041,디자인심리학,3,2024~2025 강의시간표,,강의시간표 추정
+T029,3,1,전선,T020038,디자인공예 및 논리 논술,2,2024~2025 강의시간표,,강의시간표 추정
+T034,1,1,전기,CTA0013,뷰티디자인기초,3,2024~2025 강의시간표,,강의시간표 추정
+T034,1,1,전기,T030107,기초에스테틱,3,2024~2025 강의시간표,,강의시간표 추정
+T034,2,1,전필,T030103,네일아트 및 케어,3,2024~2025 강의시간표,,강의시간표 추정
+T034,2,1,전필,T030118,기초헤어컬러,3,2024~2025 강의시간표,,강의시간표 추정
+T034,2,1,전선,T030124,스테이지메이크업,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,1,전선,T030127,메디컬스킨케어,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,1,전선,T030101,미용학개론,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,1,전선,T030126,아로마테라피,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,1,전선,T030106,응용메이크업,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,1,전선,T030125,응용헤어컬러,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,1,전선,T030114,뷰티스타일링,3,2024~2025 강의시간표,,강의시간표 추정
+T034,4,1,전선,T030128,아트메이크업,3,2024~2025 강의시간표,,강의시간표 추정
+T034,4,1,전선,T030129,뷰티매니지먼트,3,2024~2025 강의시간표,,강의시간표 추정
+T034,4,1,전선,T030111,응용헤어,3,2024~2025 강의시간표,,강의시간표 추정
+T034,4,1,전선,T030130,뷰티취업종합설계,3,2024~2025 강의시간표,,강의시간표 추정
+T034,2,1,전선,R010055,서비스운영관리,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,1,전선,T010002,칼라스튜디오,3,2024~2025 강의시간표,,강의시간표 추정
+T034,1,1,전기,T030104,기초메이크업,3,2024~2025 강의시간표,,강의시간표 추정
+T034,2,1,전필,T030139,헤어컬러링,3,2024~2025 강의시간표,,강의시간표 추정
+T034,2,1,전선,T030137,뷰티외국어,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,1,전필,T030135,기초코스메틱,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,1,전필,T030140,응용헤어커트,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,1,전선,T030134,응용네일아트,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,1,전선,T030141,뷰티스튜디오,3,2024~2025 강의시간표,,강의시간표 추정
+T034,4,1,전선,T030133,헤어스타일링,3,2024~2025 강의시간표,,강의시간표 추정
+T034,4,1,전선,T030136,뷰티콘텐츠제작,3,2024~2025 강의시간표,,강의시간표 추정
+T034,1,2,전기,T030142,기초헤어커트,3,2024~2025 강의시간표,,강의시간표 추정
+T034,2,2,전필,T030146,기초네일아트,3,2024~2025 강의시간표,,강의시간표 추정
+T034,2,2,전필,T030102,뷰티일러스트레이션,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,2,전선,T030109,뷰티상품기획,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,2,전선,T030116,응용에스테틱,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,2,전선,T030117,캐릭터메이크업,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,2,전선,T030120,뷰티포트폴리오,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,2,전선,T030132,뷰티현장프리인턴십,3,2024~2025 강의시간표,,강의시간표 추정
+T034,3,2,전선,T030143,두피 및 퍼머넌트,3,2024~2025 강의시간표,,강의시간표 추정
+T034,4,2,전선,T030119,바디트리트먼트,3,2024~2025 강의시간표,,강의시간표 추정
+T034,4,2,전선,T030113,뷰티글로벌마케팅,3,2024~2025 강의시간표,,강의시간표 추정
+T034,4,2,전선,T030144,헤어졸업작품연출,3,2024~2025 강의시간표,,강의시간표 추정
+T034,4,2,전선,T030145,메이크업졸업작품연출,3,2024~2025 강의시간표,,강의시간표 추정
+T037,1,1,전기,CTE0002,웹프로그래밍기초,3,2024~2025 강의시간표,,강의시간표 추정
+T037,1,1,전기,V020001,객체지향언어1,3,2024~2025 강의시간표,,강의시간표 추정
+T037,2,1,전기,V020002,자료구조,3,2024~2025 강의시간표,,강의시간표 추정
+T037,2,1,전선,V020003,컴퓨터구조,3,2024~2025 강의시간표,,강의시간표 추정
+T037,2,1,전선,V020004,프로그래밍랩,3,2024~2025 강의시간표,,강의시간표 추정
+T037,2,1,전선,V020005,프로그래밍언어론,3,2024~2025 강의시간표,,강의시간표 추정
+T037,2,1,전선,V020006,확률및통계,3,2024~2025 강의시간표,,강의시간표 추정
+T037,3,1,전선,V020012,데이터베이스,3,2024~2025 강의시간표,,강의시간표 추정
+T037,3,1,전선,V020013,소프트웨어공학,3,2024~2025 강의시간표,,강의시간표 추정
+T037,3,1,전선,V020014,운영체제,3,2024~2025 강의시간표,,강의시간표 추정
+T037,3,1,전선,V020015,컴퓨터그래픽스,3,2024~2025 강의시간표,,강의시간표 추정
+T037,3,1,전필,V023004,영상처리,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,1,전필,V020020,정보보안,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,1,전선,V020022,컴파일러,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,1,전선,V020028,취창업 세미나,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,1,전선,V021001,캡스톤디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,1,전필,V023006,디지털콘텐츠기획및제작,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,1,전선,V020024,SW 통합구현(IPP),3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,1,전선,V020025,사용자인터페이스와 서버구현(IPP),3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,1,전필,V020026,SW설계 및 테스트(IPP),3,2024~2025 강의시간표,,강의시간표 추정
+T037,1,2,전필,V023003,게임그래픽&애니메이션,3,2024~2025 강의시간표,,강의시간표 추정
+T037,2,2,전필,V020007,객체지향언어2,3,2024~2025 강의시간표,,강의시간표 추정
+T037,2,2,전필,V020008,데이터통신,3,2024~2025 강의시간표,,강의시간표 추정
+T037,2,2,전선,V020009,선형대수,3,2024~2025 강의시간표,,강의시간표 추정
+T037,2,2,전선,V020010,알고리즘,3,2024~2025 강의시간표,,강의시간표 추정
+T037,2,2,전선,V020011,오픈소스소프트웨어,3,2024~2025 강의시간표,,강의시간표 추정
+T037,3,2,전필,V023005,가상현실,3,2024~2025 강의시간표,,강의시간표 추정
+T037,3,2,전필,V020017,네트워크프로그래밍,3,2024~2025 강의시간표,,강의시간표 추정
+T037,3,2,전필,V020018,설계패턴,3,2024~2025 강의시간표,,강의시간표 추정
+T037,3,2,전선,V020016,시스템프로그래밍,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,2,전선,V020019,컴퓨터비젼,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,2,전선,V020034,SW프리캡스톤디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,2,전선,V020032,게임프로그래밍,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,2,전선,V020035,SW온캠퍼스인턴십,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,1,전필,V023009,XR 프로그래밍,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,2,전선,V023010,게임프로그래밍,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,2,전필,V021009,모바일시스템응용프로젝트,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,2,전필,V020036,XR 온캠퍼스인턴십,3,2024~2025 강의시간표,,강의시간표 추정
+T037,4,2,전선,V020037,AI/클라우드온캠퍼스인턴십,3,2024~2025 강의시간표,,강의시간표 추정
+C04,3,1,전선,V080001,VR/AR,3,2024~2025 강의시간표,,강의시간표 추정
+C04,3,1,전선,V080004,스마트팩토리 캡스톤 디자인,3,2024~2025 강의시간표,,강의시간표 추정
+C04,3,1,전선,V080006,SAP 구매 프로세스,3,2024~2025 강의시간표,,강의시간표 추정
+C04,3,1,전선,V080005,IoT 시스템 및 실습,3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,1,전선,W040023,기술경영,3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,1,전선,V080008,생산운영관리,3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,1,전선,V080009,디자인과 제조,3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,1,전선,V080007,품질 및 공정관리,3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,1,전선,W040014,기업진단방법론,3,2024~2025 강의시간표,,강의시간표 추정
+C04,3,2,전선,V080013,스마트팩토리 개론,3,2024~2025 강의시간표,,강의시간표 추정
+C04,3,2,전선,W040005,프로세스 혁신,3,2024~2025 강의시간표,,강의시간표 추정
+C04,3,2,전선,V080014,생산 빅데이터,3,2024~2025 강의시간표,,강의시간표 추정
+C04,3,2,전선,V080015,산업인공지능,3,2024~2025 강의시간표,,강의시간표 추정
+C04,3,2,전선,V080023,스마트팩토리 사례 연구,3,2024~2025 강의시간표,,강의시간표 추정
+C04,3,2,전선,V080017,제조공정 및 자동화,3,2024~2025 강의시간표,,강의시간표 추정
+C04,3,2,전선,W040039,컨설팅방법론,3,2024~2025 강의시간표,,강의시간표 추정
+C04,3,2,전선,V080018,창의 팩토리,3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,2,전선,V080024,SAP 생산 프로세스,3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,2,전선,V080027,스마트팩토리 캡스톤디자인,3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,2,전선,V080012,디지털 매뉴팩쳐링,3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,2,전선,V080016,설비관리 및 예지보전,3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,2,전선,V080025,제조업 ESG 경영,3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,2,전선,V080026,SAP 영업물류 프로세스,3,2024~2025 강의시간표,,강의시간표 추정
+C04,3,1,전선,V080010,산업응용통계 및 예측기법,3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,1,전선,W040033,생산성혁신 컨설팅실무,3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,2,전선,V080028,MES 활용 실무 (1~8주),3,2024~2025 강의시간표,,강의시간표 추정
+C04,4,2,전선,W040045,스마트물류 관리 (9~16주),3,2024~2025 강의시간표,,강의시간표 추정
+T041,1,1,전기,CTE0005,창의적 기계설계,3,2024~2025 강의시간표,,강의시간표 추정
+T041,2,1,전기,V030004,재료역학1,3,2024~2025 강의시간표,,강의시간표 추정
+T041,2,1,전선,V030005,프로그래밍 기초1,3,2024~2025 강의시간표,,강의시간표 추정
+T041,2,1,전선,V030003,동역학,3,2024~2025 강의시간표,,강의시간표 추정
+T041,3,1,전필,V036008,CAD2,3,2024~2025 강의시간표,,강의시간표 추정
+T041,3,1,전필,V030013,열역학2,3,2024~2025 강의시간표,,강의시간표 추정
+T041,3,1,전선,V036004,기계설계,3,2024~2025 강의시간표,,강의시간표 추정
+T041,4,1,전필,V036007,유한요소 해석,3,2024~2025 강의시간표,,강의시간표 추정
+T041,4,1,전선,V036002,기계설계 캡스톤디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T041,1,2,전필,V036003,재료역학2,3,2024~2025 강의시간표,,강의시간표 추정
+T041,1,2,전필,V030007,공업수학2,3,2024~2025 강의시간표,,강의시간표 추정
+T041,2,2,전필,V030009,열역학1,3,2024~2025 강의시간표,,강의시간표 추정
+T041,2,2,전필,V030011,프로그래밍기초2,3,2024~2025 강의시간표,,강의시간표 추정
+T041,2,2,전선,V030042,CAD1,3,2024~2025 강의시간표,,강의시간표 추정
+T041,3,2,전선,V030043,유체역학1,3,2024~2025 강의시간표,,강의시간표 추정
+T041,3,2,전선,V036001,응용기계설계 및 실습,3,2024~2025 강의시간표,,강의시간표 추정
+T041,3,2,전필,V036006,기계제작법,3,2024~2025 강의시간표,,강의시간표 추정
+T041,3,2,전필,V030015,기계실험 및 측정,3,2024~2025 강의시간표,,강의시간표 추정
+T041,3,2,전선,V030016,기구학,3,2024~2025 강의시간표,,강의시간표 추정
+T041,4,2,전선,V030018,에너지공학,3,2024~2025 강의시간표,,강의시간표 추정
+T041,4,2,전선,V030044,유체역학2,3,2024~2025 강의시간표,,강의시간표 추정
+T041,4,2,전선,V030049,최적환기 설계 실무,3,2024~2025 강의시간표,,강의시간표 추정
+T042,1,1,전기,CTE0027,로봇공학기초,3,2024~2025 강의시간표,,강의시간표 추정
+T042,1,1,전기,V030001,공업수학1,3,2024~2025 강의시간표,,강의시간표 추정
+T042,2,1,전기,V030002,기계재료학,3,2024~2025 강의시간표,,강의시간표 추정
+T042,2,1,전선,V030012,환경안전공학,3,2024~2025 강의시간표,,강의시간표 추정
+T042,3,1,전선,V037003,자동제어,3,2024~2025 강의시간표,,강의시간표 추정
+T042,3,1,전필,V037004,수치해석 및 실습,3,2024~2025 강의시간표,,강의시간표 추정
+T042,3,1,전선,V030006,컴퓨터기반계측 및 제어,3,2024~2025 강의시간표,,강의시간표 추정
+T042,4,1,전선,V037007,나노멤스공학,3,2024~2025 강의시간표,,강의시간표 추정
+T042,4,1,전필,V037002,기계자동화 캡스톤디자인,3,2024~2025 강의시간표,,강의시간표 추정
+T042,1,2,전기,V030007,공업수학2,3,2024~2025 강의시간표,,강의시간표 추정
+T042,2,2,전기,V030009,열역학1,3,2024~2025 강의시간표,,강의시간표 추정
+T042,2,2,전기,V030011,프로그래밍기초2,3,2024~2025 강의시간표,,강의시간표 추정
+T042,2,2,전선,V030042,CAD1,3,2024~2025 강의시간표,,강의시간표 추정
+T042,2,2,전선,V030043,유체역학1,3,2024~2025 강의시간표,,강의시간표 추정
+T042,3,2,전선,V037005,진동학,3,2024~2025 강의시간표,,강의시간표 추정
+T042,3,2,전필,V037008,메카트로닉스,3,2024~2025 강의시간표,,강의시간표 추정
+T042,3,2,전필,V030015,기계실험 및 측정,3,2024~2025 강의시간표,,강의시간표 추정
+T042,3,2,전선,V030016,기구학,3,2024~2025 강의시간표,,강의시간표 추정
+T042,4,2,전선,V030018,에너지공학,3,2024~2025 강의시간표,,강의시간표 추정
+T042,4,2,전선,V030044,유체역학2,3,2024~2025 강의시간표,,강의시간표 추정
+T042,4,2,전선,V030049,최적환기 설계 실무,3,2024~2025 강의시간표,,강의시간표 추정
